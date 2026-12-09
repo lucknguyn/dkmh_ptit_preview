@@ -114,6 +114,20 @@
     }
     .filter-row { display: flex; gap: 8px; }
     .filter-row select { flex: 1; }
+    .day-filter { display: flex; flex-wrap: wrap; gap: 4px; }
+    .day-chip {
+      flex: 1;
+      min-width: 34px;
+      padding: 5px 0;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--bg);
+      color: var(--muted);
+      font-size: 0.8rem;
+      cursor: pointer;
+      user-select: none;
+    }
+    .day-chip.active { background: var(--accent, #3b82f6); border-color: var(--accent, #3b82f6); color: #fff; }
     .course-list {
       flex: 1;
       overflow-y: auto;
@@ -366,6 +380,22 @@
             <option value="remaining-asc">Còn chỗ (ít → nhiều)</option>
             <option value="credits">Số tín chỉ</option>
             <option value="name">Tên môn</option>
+          </select>
+        </div>
+        <div class="day-filter" id="day-filter">
+          <button type="button" class="day-chip" data-day="0">T2</button>
+          <button type="button" class="day-chip" data-day="1">T3</button>
+          <button type="button" class="day-chip" data-day="2">T4</button>
+          <button type="button" class="day-chip" data-day="3">T5</button>
+          <button type="button" class="day-chip" data-day="4">T6</button>
+          <button type="button" class="day-chip" data-day="5">T7</button>
+          <button type="button" class="day-chip" data-day="6">CN</button>
+        </div>
+        <div class="filter-row">
+          <select id="day-mode">
+            <option value="any">Lọc thứ: có học vào thứ đã chọn</option>
+            <option value="only">Lọc thứ: chỉ học trong thứ đã chọn</option>
+            <option value="exclude">Lọc thứ: không học vào thứ đã chọn</option>
           </select>
         </div>
         <label style="font-size:0.82rem;color:var(--muted)">
@@ -724,6 +754,10 @@
       const teacherFilter = document.getElementById("filter-teacher").value;
       const sort = document.getElementById("sort").value;
       const onlyAvail = document.getElementById("only-available").checked;
+      const dayMode = document.getElementById("day-mode").value;
+      const dayFilter = new Set(
+        [...document.querySelectorAll("#day-filter .day-chip.active")].map(b => +b.dataset.day)
+      );
       const conflicts = getConflicts(selected);
       const conflictIds = new Set();
       conflicts.forEach(p => { conflictIds.add(p.a.id); conflictIds.add(p.b.id); });
@@ -732,6 +766,12 @@
         if (codeFilter && c.code !== codeFilter) return false;
         if (teacherFilter && !hasTeacher(c, teacherFilter)) return false;
         if (onlyAvail && c.remaining <= 0) return false;
+        if (dayFilter.size) {
+          const days = c.slots.map(s => s.day);
+          if (dayMode === "any" && !days.some(d => dayFilter.has(d))) return false;
+          if (dayMode === "only" && (!days.length || !days.every(d => dayFilter.has(d)))) return false;
+          if (dayMode === "exclude" && days.some(d => dayFilter.has(d))) return false;
+        }
         if (q) {
           const hay = `${c.code} ${c.name} ${c.group} ${teachersOf(c)}`.toLowerCase();
           if (!hay.includes(q)) return false;
@@ -983,7 +1023,10 @@
       await uploadDataTxt(text);
     });
 
-    ["search", "filter-teacher", "sort", "only-available"].forEach(id => {
+    document.querySelectorAll("#day-filter .day-chip").forEach(btn => {
+      btn.addEventListener("click", () => { btn.classList.toggle("active"); renderCourseList(); });
+    });
+    ["search", "filter-teacher", "sort", "only-available", "day-mode"].forEach(id => {
       document.getElementById(id).addEventListener("input", renderCourseList);
       document.getElementById(id).addEventListener("change", renderCourseList);
     });
