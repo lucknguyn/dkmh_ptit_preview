@@ -1,0 +1,3534 @@
+[
+  {
+    "id": "INT1303-01-01",
+    "code": "INT1303",
+    "name": "An toàn và bảo mật hệ thống thông tin",
+    "group": "01",
+    "team": "01",
+    "credits": 3,
+    "class": "D24CQCN03-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 13,
+        "end": 16,
+        "teacher": "N.H.Cương",
+        "type": "TH",
+        "dateStart": "2027-04-12",
+        "dateEnd": "2027-04-12",
+        "raw": "Thứ 2, tiết 13 → 16, GV N.H.Cương, 12/04/27 (TH)"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 1,
+        "end": 2,
+        "teacher": "N.H.Cương",
+        "type": "LT",
+        "dateStart": "2027-01-12",
+        "dateEnd": "2027-01-26",
+        "raw": "Thứ 3, tiết 1 → 2, GV N.H.Cương, 12/01/27 đến 26/01/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 3,
+        "end": 3,
+        "teacher": "N.H.Cương",
+        "type": "LT",
+        "dateStart": "2027-01-12",
+        "dateEnd": "2027-01-26",
+        "raw": "Thứ 3, tiết 3 → 3, GV N.H.Cương, 12/01/27 đến 26/01/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 1,
+        "end": 2,
+        "teacher": "N.H.Cương",
+        "type": "LT",
+        "dateStart": "2027-02-23",
+        "dateEnd": "2027-05-18",
+        "raw": "Thứ 3, tiết 1 → 2, GV N.H.Cương, 23/02/27 đến 18/05/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 3,
+        "end": 3,
+        "teacher": "N.H.Cương",
+        "type": "LT",
+        "dateStart": "2027-02-23",
+        "dateEnd": "2027-02-23",
+        "raw": "Thứ 3, tiết 3 → 3, GV N.H.Cương, 23/02/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 3,
+        "end": 3,
+        "teacher": "N.H.Cương",
+        "type": "LT",
+        "dateStart": "2027-04-27",
+        "dateEnd": "2027-05-18",
+        "raw": "Thứ 3, tiết 3 → 3, GV N.H.Cương, 27/04/27 đến 18/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1303-02-01",
+    "code": "INT1303",
+    "name": "An toàn và bảo mật hệ thống thông tin",
+    "group": "02",
+    "team": "01",
+    "credits": 3,
+    "class": "D24CQCN03-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 13,
+        "end": 16,
+        "teacher": "N.H.Cương",
+        "type": "TH",
+        "dateStart": "2027-04-19",
+        "dateEnd": "2027-04-19",
+        "raw": "Thứ 2, tiết 13 → 16, GV N.H.Cương, 19/04/27 (TH)"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 4,
+        "end": 5,
+        "teacher": "N.H.Cương",
+        "type": "LT",
+        "dateStart": "2027-01-12",
+        "dateEnd": "2027-01-26",
+        "raw": "Thứ 3, tiết 4 → 5, GV N.H.Cương, 12/01/27 đến 26/01/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 4,
+        "end": 5,
+        "teacher": "N.H.Cương",
+        "type": "LT",
+        "dateStart": "2027-02-23",
+        "dateEnd": "2027-05-18",
+        "raw": "Thứ 3, tiết 4 → 5, GV N.H.Cương, 23/02/27 đến 18/05/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 3,
+        "end": 3,
+        "teacher": "N.H.Cương",
+        "type": "LT",
+        "dateStart": "2027-03-02",
+        "dateEnd": "2027-04-20",
+        "raw": "Thứ 3, tiết 3 → 3, GV N.H.Cương, 02/03/27 đến 20/04/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1303-03-01",
+    "code": "INT1303",
+    "name": "An toàn và bảo mật hệ thống thông tin",
+    "group": "03",
+    "team": "01",
+    "credits": 3,
+    "class": "D24CQCN01-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 13,
+        "end": 16,
+        "teacher": "V.M.Mạnh",
+        "type": "TH",
+        "dateStart": "2027-04-26",
+        "dateEnd": "2027-04-26",
+        "raw": "Thứ 2, tiết 13 → 16, GV V.M.Mạnh, 26/04/27 (TH)"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 7,
+        "end": 7,
+        "teacher": "V.M.Mạnh",
+        "type": "LT",
+        "dateStart": "2027-01-12",
+        "dateEnd": "2027-01-26",
+        "raw": "Thứ 3, tiết 7 → 7, GV V.M.Mạnh, 12/01/27 đến 26/01/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 8,
+        "end": 9,
+        "teacher": "V.M.Mạnh",
+        "type": "LT",
+        "dateStart": "2027-01-12",
+        "dateEnd": "2027-01-26",
+        "raw": "Thứ 3, tiết 8 → 9, GV V.M.Mạnh, 12/01/27 đến 26/01/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 7,
+        "end": 7,
+        "teacher": "V.M.Mạnh",
+        "type": "LT",
+        "dateStart": "2027-02-23",
+        "dateEnd": "2027-05-04",
+        "raw": "Thứ 3, tiết 7 → 7, GV V.M.Mạnh, 23/02/27 đến 04/05/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 8,
+        "end": 9,
+        "teacher": "V.M.Mạnh",
+        "type": "LT",
+        "dateStart": "2027-02-23",
+        "dateEnd": "2027-05-04",
+        "raw": "Thứ 3, tiết 8 → 9, GV V.M.Mạnh, 23/02/27 đến 04/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1303-04-01",
+    "code": "INT1303",
+    "name": "An toàn và bảo mật hệ thống thông tin",
+    "group": "04",
+    "team": "01",
+    "credits": 3,
+    "class": "D24CQCN01-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 10,
+        "end": 11,
+        "teacher": "V.M.Mạnh",
+        "type": "LT",
+        "dateStart": "2027-01-12",
+        "dateEnd": "2027-01-26",
+        "raw": "Thứ 3, tiết 10 → 11, GV V.M.Mạnh, 12/01/27 đến 26/01/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 12,
+        "end": 12,
+        "teacher": "V.M.Mạnh",
+        "type": "LT",
+        "dateStart": "2027-01-12",
+        "dateEnd": "2027-01-26",
+        "raw": "Thứ 3, tiết 12 → 12, GV V.M.Mạnh, 12/01/27 đến 26/01/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 10,
+        "end": 11,
+        "teacher": "V.M.Mạnh",
+        "type": "LT",
+        "dateStart": "2027-02-23",
+        "dateEnd": "2027-05-04",
+        "raw": "Thứ 3, tiết 10 → 11, GV V.M.Mạnh, 23/02/27 đến 04/05/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 12,
+        "end": 12,
+        "teacher": "V.M.Mạnh",
+        "type": "LT",
+        "dateStart": "2027-02-23",
+        "dateEnd": "2027-05-04",
+        "raw": "Thứ 3, tiết 12 → 12, GV V.M.Mạnh, 23/02/27 đến 04/05/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 13,
+        "end": 16,
+        "teacher": "V.M.Mạnh",
+        "type": "TH",
+        "dateStart": "2027-04-14",
+        "dateEnd": "2027-04-14",
+        "raw": "Thứ 4, tiết 13 → 16, GV V.M.Mạnh, 14/04/27 (TH)"
+      }
+    ]
+  },
+  {
+    "id": "INT1303-05-01",
+    "code": "INT1303",
+    "name": "An toàn và bảo mật hệ thống thông tin",
+    "group": "05",
+    "team": "01",
+    "credits": 3,
+    "class": "D24CQCN01-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 13,
+        "end": 16,
+        "teacher": "Đ.T.Duy",
+        "type": "TH",
+        "dateStart": "2027-04-21",
+        "dateEnd": "2027-04-21",
+        "raw": "Thứ 4, tiết 13 → 16, GV Đ.T.Duy, 21/04/27 (TH)"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 1,
+        "end": 2,
+        "teacher": "Đ.T.Duy",
+        "type": "LT",
+        "dateStart": "2027-01-16",
+        "dateEnd": "2027-01-30",
+        "raw": "Thứ 7, tiết 1 → 2, GV Đ.T.Duy, 16/01/27 đến 30/01/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 3,
+        "end": 3,
+        "teacher": "Đ.T.Duy",
+        "type": "LT",
+        "dateStart": "2027-01-16",
+        "dateEnd": "2027-01-30",
+        "raw": "Thứ 7, tiết 3 → 3, GV Đ.T.Duy, 16/01/27 đến 30/01/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 1,
+        "end": 2,
+        "teacher": "Đ.T.Duy",
+        "type": "LT",
+        "dateStart": "2027-02-27",
+        "dateEnd": "2027-05-22",
+        "raw": "Thứ 7, tiết 1 → 2, GV Đ.T.Duy, 27/02/27 đến 22/05/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 3,
+        "end": 3,
+        "teacher": "Đ.T.Duy",
+        "type": "LT",
+        "dateStart": "2027-02-27",
+        "dateEnd": "2027-02-27",
+        "raw": "Thứ 7, tiết 3 → 3, GV Đ.T.Duy, 27/02/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 3,
+        "end": 3,
+        "teacher": "Đ.T.Duy",
+        "type": "LT",
+        "dateStart": "2027-05-01",
+        "dateEnd": "2027-05-22",
+        "raw": "Thứ 7, tiết 3 → 3, GV Đ.T.Duy, 01/05/27 đến 22/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1303-06-01",
+    "code": "INT1303",
+    "name": "An toàn và bảo mật hệ thống thông tin",
+    "group": "06",
+    "team": "01",
+    "credits": 3,
+    "class": "D24CQCN01-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 13,
+        "end": 16,
+        "teacher": "Đ.T.Duy",
+        "type": "TH",
+        "dateStart": "2027-04-28",
+        "dateEnd": "2027-04-28",
+        "raw": "Thứ 4, tiết 13 → 16, GV Đ.T.Duy, 28/04/27 (TH)"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 4,
+        "end": 5,
+        "teacher": "Đ.T.Duy",
+        "type": "LT",
+        "dateStart": "2027-01-16",
+        "dateEnd": "2027-01-30",
+        "raw": "Thứ 7, tiết 4 → 5, GV Đ.T.Duy, 16/01/27 đến 30/01/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 4,
+        "end": 5,
+        "teacher": "Đ.T.Duy",
+        "type": "LT",
+        "dateStart": "2027-02-27",
+        "dateEnd": "2027-05-22",
+        "raw": "Thứ 7, tiết 4 → 5, GV Đ.T.Duy, 27/02/27 đến 22/05/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 3,
+        "end": 3,
+        "teacher": "Đ.T.Duy",
+        "type": "LT",
+        "dateStart": "2027-03-06",
+        "dateEnd": "2027-04-24",
+        "raw": "Thứ 7, tiết 3 → 3, GV Đ.T.Duy, 06/03/27 đến 24/04/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1303-07-01",
+    "code": "INT1303",
+    "name": "An toàn và bảo mật hệ thống thông tin",
+    "group": "07",
+    "team": "01",
+    "credits": 3,
+    "class": "D24CQCN03-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 13,
+        "end": 16,
+        "teacher": "Đ.T.Duy",
+        "type": "TH",
+        "dateStart": "2027-04-22",
+        "dateEnd": "2027-04-22",
+        "raw": "Thứ 5, tiết 13 → 16, GV Đ.T.Duy, 22/04/27 (TH)"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 7,
+        "end": 7,
+        "teacher": "Đ.T.Duy",
+        "type": "LT",
+        "dateStart": "2027-01-16",
+        "dateEnd": "2027-01-30",
+        "raw": "Thứ 7, tiết 7 → 7, GV Đ.T.Duy, 16/01/27 đến 30/01/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 8,
+        "end": 9,
+        "teacher": "Đ.T.Duy",
+        "type": "LT",
+        "dateStart": "2027-01-16",
+        "dateEnd": "2027-01-30",
+        "raw": "Thứ 7, tiết 8 → 9, GV Đ.T.Duy, 16/01/27 đến 30/01/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 7,
+        "end": 7,
+        "teacher": "Đ.T.Duy",
+        "type": "LT",
+        "dateStart": "2027-02-27",
+        "dateEnd": "2027-05-08",
+        "raw": "Thứ 7, tiết 7 → 7, GV Đ.T.Duy, 27/02/27 đến 08/05/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 8,
+        "end": 9,
+        "teacher": "Đ.T.Duy",
+        "type": "LT",
+        "dateStart": "2027-02-27",
+        "dateEnd": "2027-05-08",
+        "raw": "Thứ 7, tiết 8 → 9, GV Đ.T.Duy, 27/02/27 đến 08/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1303-08-01",
+    "code": "INT1303",
+    "name": "An toàn và bảo mật hệ thống thông tin",
+    "group": "08",
+    "team": "01",
+    "credits": 3,
+    "class": "D24CQCN03-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 13,
+        "end": 16,
+        "teacher": "Đ.T.Duy",
+        "type": "TH",
+        "dateStart": "2027-04-29",
+        "dateEnd": "2027-04-29",
+        "raw": "Thứ 5, tiết 13 → 16, GV Đ.T.Duy, 29/04/27 (TH)"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 10,
+        "end": 11,
+        "teacher": "Đ.T.Duy",
+        "type": "LT",
+        "dateStart": "2027-01-16",
+        "dateEnd": "2027-01-30",
+        "raw": "Thứ 7, tiết 10 → 11, GV Đ.T.Duy, 16/01/27 đến 30/01/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 12,
+        "end": 12,
+        "teacher": "Đ.T.Duy",
+        "type": "LT",
+        "dateStart": "2027-01-16",
+        "dateEnd": "2027-01-30",
+        "raw": "Thứ 7, tiết 12 → 12, GV Đ.T.Duy, 16/01/27 đến 30/01/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 10,
+        "end": 11,
+        "teacher": "Đ.T.Duy",
+        "type": "LT",
+        "dateStart": "2027-02-27",
+        "dateEnd": "2027-05-08",
+        "raw": "Thứ 7, tiết 10 → 11, GV Đ.T.Duy, 27/02/27 đến 08/05/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 12,
+        "end": 12,
+        "teacher": "Đ.T.Duy",
+        "type": "LT",
+        "dateStart": "2027-02-27",
+        "dateEnd": "2027-05-08",
+        "raw": "Thứ 7, tiết 12 → 12, GV Đ.T.Duy, 27/02/27 đến 08/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1340-05--",
+    "code": "INT1340",
+    "name": "Nhập môn công nghệ phần mềm",
+    "group": "05",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 1,
+        "end": 2,
+        "teacher": "N.Đ.Hiến",
+        "type": "LT",
+        "dateStart": "2027-01-12",
+        "dateEnd": "2027-01-26",
+        "raw": "Thứ 3, tiết 1 → 2, GV N.Đ.Hiến, 12/01/27 đến 26/01/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 3,
+        "end": 3,
+        "teacher": "N.Đ.Hiến",
+        "type": "LT",
+        "dateStart": "2027-01-12",
+        "dateEnd": "2027-01-26",
+        "raw": "Thứ 3, tiết 3 → 3, GV N.Đ.Hiến, 12/01/27 đến 26/01/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 1,
+        "end": 2,
+        "teacher": "N.Đ.Hiến",
+        "type": "LT",
+        "dateStart": "2027-02-23",
+        "dateEnd": "2027-05-18",
+        "raw": "Thứ 3, tiết 1 → 2, GV N.Đ.Hiến, 23/02/27 đến 18/05/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 3,
+        "end": 3,
+        "teacher": "N.Đ.Hiến",
+        "type": "LT",
+        "dateStart": "2027-02-23",
+        "dateEnd": "2027-02-23",
+        "raw": "Thứ 3, tiết 3 → 3, GV N.Đ.Hiến, 23/02/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 13,
+        "end": 14,
+        "teacher": "N.Đ.Hiến",
+        "type": "LT",
+        "dateStart": "2027-03-16",
+        "dateEnd": "2027-03-23",
+        "raw": "Thứ 3, tiết 13 → 14, GV N.Đ.Hiến, 16/03/27 đến 23/03/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 3,
+        "end": 3,
+        "teacher": "N.Đ.Hiến",
+        "type": "LT",
+        "dateStart": "2027-04-27",
+        "dateEnd": "2027-05-18",
+        "raw": "Thứ 3, tiết 3 → 3, GV N.Đ.Hiến, 27/04/27 đến 18/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1340-06--",
+    "code": "INT1340",
+    "name": "Nhập môn công nghệ phần mềm",
+    "group": "06",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 4,
+        "end": 5,
+        "teacher": "N.Đ.Hiến",
+        "type": "LT",
+        "dateStart": "2027-01-12",
+        "dateEnd": "2027-01-26",
+        "raw": "Thứ 3, tiết 4 → 5, GV N.Đ.Hiến, 12/01/27 đến 26/01/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 4,
+        "end": 5,
+        "teacher": "N.Đ.Hiến",
+        "type": "LT",
+        "dateStart": "2027-02-23",
+        "dateEnd": "2027-05-18",
+        "raw": "Thứ 3, tiết 4 → 5, GV N.Đ.Hiến, 23/02/27 đến 18/05/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 3,
+        "end": 3,
+        "teacher": "N.Đ.Hiến",
+        "type": "LT",
+        "dateStart": "2027-03-02",
+        "dateEnd": "2027-04-20",
+        "raw": "Thứ 3, tiết 3 → 3, GV N.Đ.Hiến, 02/03/27 đến 20/04/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 13,
+        "end": 14,
+        "teacher": "N.Đ.Hiến",
+        "type": "LT",
+        "dateStart": "2027-03-30",
+        "dateEnd": "2027-04-06",
+        "raw": "Thứ 3, tiết 13 → 14, GV N.Đ.Hiến, 30/03/27 đến 06/04/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1340-07--",
+    "code": "INT1340",
+    "name": "Nhập môn công nghệ phần mềm",
+    "group": "07",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 7,
+        "end": 7,
+        "teacher": "L.H.Dũng",
+        "type": "LT",
+        "dateStart": "2027-01-15",
+        "dateEnd": "2027-01-29",
+        "raw": "Thứ 6, tiết 7 → 7, GV L.H.Dũng, 15/01/27 đến 29/01/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 8,
+        "end": 9,
+        "teacher": "L.H.Dũng",
+        "type": "LT",
+        "dateStart": "2027-01-15",
+        "dateEnd": "2027-01-29",
+        "raw": "Thứ 6, tiết 8 → 9, GV L.H.Dũng, 15/01/27 đến 29/01/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 7,
+        "end": 7,
+        "teacher": "L.H.Dũng",
+        "type": "LT",
+        "dateStart": "2027-02-26",
+        "dateEnd": "2027-05-07",
+        "raw": "Thứ 6, tiết 7 → 7, GV L.H.Dũng, 26/02/27 đến 07/05/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 8,
+        "end": 9,
+        "teacher": "L.H.Dũng",
+        "type": "LT",
+        "dateStart": "2027-02-26",
+        "dateEnd": "2027-05-14",
+        "raw": "Thứ 6, tiết 8 → 9, GV L.H.Dũng, 26/02/27 đến 14/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1340-08--",
+    "code": "INT1340",
+    "name": "Nhập môn công nghệ phần mềm",
+    "group": "08",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 10,
+        "end": 11,
+        "teacher": "L.H.Dũng",
+        "type": "LT",
+        "dateStart": "2027-01-15",
+        "dateEnd": "2027-01-29",
+        "raw": "Thứ 6, tiết 10 → 11, GV L.H.Dũng, 15/01/27 đến 29/01/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 12,
+        "end": 12,
+        "teacher": "L.H.Dũng",
+        "type": "LT",
+        "dateStart": "2027-01-15",
+        "dateEnd": "2027-01-29",
+        "raw": "Thứ 6, tiết 12 → 12, GV L.H.Dũng, 15/01/27 đến 29/01/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 10,
+        "end": 11,
+        "teacher": "L.H.Dũng",
+        "type": "LT",
+        "dateStart": "2027-02-26",
+        "dateEnd": "2027-05-14",
+        "raw": "Thứ 6, tiết 10 → 11, GV L.H.Dũng, 26/02/27 đến 14/05/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 12,
+        "end": 12,
+        "teacher": "L.H.Dũng",
+        "type": "LT",
+        "dateStart": "2027-02-26",
+        "dateEnd": "2027-05-07",
+        "raw": "Thứ 6, tiết 12 → 12, GV L.H.Dũng, 26/02/27 đến 07/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1340-09--",
+    "code": "INT1340",
+    "name": "Nhập môn công nghệ phần mềm",
+    "group": "09",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 1,
+        "end": 2,
+        "teacher": "M.N.Lương",
+        "type": "LT",
+        "dateStart": "2027-01-16",
+        "dateEnd": "2027-01-30",
+        "raw": "Thứ 7, tiết 1 → 2, GV M.N.Lương, 16/01/27 đến 30/01/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 3,
+        "end": 3,
+        "teacher": "M.N.Lương",
+        "type": "LT",
+        "dateStart": "2027-01-16",
+        "dateEnd": "2027-01-30",
+        "raw": "Thứ 7, tiết 3 → 3, GV M.N.Lương, 16/01/27 đến 30/01/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 1,
+        "end": 2,
+        "teacher": "M.N.Lương",
+        "type": "LT",
+        "dateStart": "2027-02-27",
+        "dateEnd": "2027-05-22",
+        "raw": "Thứ 7, tiết 1 → 2, GV M.N.Lương, 27/02/27 đến 22/05/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 3,
+        "end": 3,
+        "teacher": "M.N.Lương",
+        "type": "LT",
+        "dateStart": "2027-02-27",
+        "dateEnd": "2027-02-27",
+        "raw": "Thứ 7, tiết 3 → 3, GV M.N.Lương, 27/02/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 13,
+        "end": 14,
+        "teacher": "M.N.Lương",
+        "type": "LT",
+        "dateStart": "2027-03-20",
+        "dateEnd": "2027-03-27",
+        "raw": "Thứ 7, tiết 13 → 14, GV M.N.Lương, 20/03/27 đến 27/03/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 3,
+        "end": 3,
+        "teacher": "M.N.Lương",
+        "type": "LT",
+        "dateStart": "2027-05-01",
+        "dateEnd": "2027-05-22",
+        "raw": "Thứ 7, tiết 3 → 3, GV M.N.Lương, 01/05/27 đến 22/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1340-10--",
+    "code": "INT1340",
+    "name": "Nhập môn công nghệ phần mềm",
+    "group": "10",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 4,
+        "end": 5,
+        "teacher": "M.N.Lương",
+        "type": "LT",
+        "dateStart": "2027-01-16",
+        "dateEnd": "2027-01-30",
+        "raw": "Thứ 7, tiết 4 → 5, GV M.N.Lương, 16/01/27 đến 30/01/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 4,
+        "end": 5,
+        "teacher": "M.N.Lương",
+        "type": "LT",
+        "dateStart": "2027-02-27",
+        "dateEnd": "2027-05-22",
+        "raw": "Thứ 7, tiết 4 → 5, GV M.N.Lương, 27/02/27 đến 22/05/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 3,
+        "end": 3,
+        "teacher": "M.N.Lương",
+        "type": "LT",
+        "dateStart": "2027-03-06",
+        "dateEnd": "2027-04-24",
+        "raw": "Thứ 7, tiết 3 → 3, GV M.N.Lương, 06/03/27 đến 24/04/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 13,
+        "end": 14,
+        "teacher": "M.N.Lương",
+        "type": "LT",
+        "dateStart": "2027-04-03",
+        "dateEnd": "2027-04-10",
+        "raw": "Thứ 7, tiết 13 → 14, GV M.N.Lương, 03/04/27 đến 10/04/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1340-11--",
+    "code": "INT1340",
+    "name": "Nhập môn công nghệ phần mềm",
+    "group": "11",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 7,
+        "end": 7,
+        "teacher": "M.N.Lương",
+        "type": "LT",
+        "dateStart": "2027-01-16",
+        "dateEnd": "2027-01-30",
+        "raw": "Thứ 7, tiết 7 → 7, GV M.N.Lương, 16/01/27 đến 30/01/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 8,
+        "end": 9,
+        "teacher": "M.N.Lương",
+        "type": "LT",
+        "dateStart": "2027-01-16",
+        "dateEnd": "2027-01-30",
+        "raw": "Thứ 7, tiết 8 → 9, GV M.N.Lương, 16/01/27 đến 30/01/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 7,
+        "end": 7,
+        "teacher": "M.N.Lương",
+        "type": "LT",
+        "dateStart": "2027-02-27",
+        "dateEnd": "2027-05-08",
+        "raw": "Thứ 7, tiết 7 → 7, GV M.N.Lương, 27/02/27 đến 08/05/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 8,
+        "end": 9,
+        "teacher": "M.N.Lương",
+        "type": "LT",
+        "dateStart": "2027-02-27",
+        "dateEnd": "2027-05-15",
+        "raw": "Thứ 7, tiết 8 → 9, GV M.N.Lương, 27/02/27 đến 15/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1340-12--",
+    "code": "INT1340",
+    "name": "Nhập môn công nghệ phần mềm",
+    "group": "12",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 7,
+        "end": 7,
+        "teacher": "L.T.Anh",
+        "type": "LT",
+        "dateStart": "2027-01-12",
+        "dateEnd": "2027-01-26",
+        "raw": "Thứ 3, tiết 7 → 7, GV L.T.Anh, 12/01/27 đến 26/01/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 8,
+        "end": 9,
+        "teacher": "L.T.Anh",
+        "type": "LT",
+        "dateStart": "2027-01-12",
+        "dateEnd": "2027-01-26",
+        "raw": "Thứ 3, tiết 8 → 9, GV L.T.Anh, 12/01/27 đến 26/01/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 7,
+        "end": 7,
+        "teacher": "L.T.Anh",
+        "type": "LT",
+        "dateStart": "2027-02-23",
+        "dateEnd": "2027-05-04",
+        "raw": "Thứ 3, tiết 7 → 7, GV L.T.Anh, 23/02/27 đến 04/05/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 8,
+        "end": 9,
+        "teacher": "L.T.Anh",
+        "type": "LT",
+        "dateStart": "2027-02-23",
+        "dateEnd": "2027-05-11",
+        "raw": "Thứ 3, tiết 8 → 9, GV L.T.Anh, 23/02/27 đến 11/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1341-06--",
+    "code": "INT1341",
+    "name": "Nhập môn trí tuệ nhân tạo",
+    "group": "06",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN07-B",
+    "capacity": 9,
+    "remaining": 9,
+    "slots": [
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 1,
+        "end": 2,
+        "teacher": "Đ.T.T.Quỳnh",
+        "type": "LT",
+        "dateStart": "2027-01-14",
+        "dateEnd": "2027-01-28",
+        "raw": "Thứ 5, tiết 1 → 2, GV Đ.T.T.Quỳnh, 14/01/27 đến 28/01/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 3,
+        "end": 3,
+        "teacher": "Đ.T.T.Quỳnh",
+        "type": "LT",
+        "dateStart": "2027-01-14",
+        "dateEnd": "2027-01-28",
+        "raw": "Thứ 5, tiết 3 → 3, GV Đ.T.T.Quỳnh, 14/01/27 đến 28/01/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 1,
+        "end": 2,
+        "teacher": "Đ.T.T.Quỳnh",
+        "type": "LT",
+        "dateStart": "2027-02-25",
+        "dateEnd": "2027-05-20",
+        "raw": "Thứ 5, tiết 1 → 2, GV Đ.T.T.Quỳnh, 25/02/27 đến 20/05/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 3,
+        "end": 3,
+        "teacher": "Đ.T.T.Quỳnh",
+        "type": "LT",
+        "dateStart": "2027-02-25",
+        "dateEnd": "2027-02-25",
+        "raw": "Thứ 5, tiết 3 → 3, GV Đ.T.T.Quỳnh, 25/02/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 13,
+        "end": 14,
+        "teacher": "Đ.T.T.Quỳnh",
+        "type": "LT",
+        "dateStart": "2027-03-18",
+        "dateEnd": "2027-03-25",
+        "raw": "Thứ 5, tiết 13 → 14, GV Đ.T.T.Quỳnh, 18/03/27 đến 25/03/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 3,
+        "end": 3,
+        "teacher": "Đ.T.T.Quỳnh",
+        "type": "LT",
+        "dateStart": "2027-04-29",
+        "dateEnd": "2027-05-20",
+        "raw": "Thứ 5, tiết 3 → 3, GV Đ.T.T.Quỳnh, 29/04/27 đến 20/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1341-07--",
+    "code": "INT1341",
+    "name": "Nhập môn trí tuệ nhân tạo",
+    "group": "07",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN07-B",
+    "capacity": 9,
+    "remaining": 9,
+    "slots": [
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 4,
+        "end": 5,
+        "teacher": "Đ.T.T.Quỳnh",
+        "type": "LT",
+        "dateStart": "2027-01-14",
+        "dateEnd": "2027-01-28",
+        "raw": "Thứ 5, tiết 4 → 5, GV Đ.T.T.Quỳnh, 14/01/27 đến 28/01/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 4,
+        "end": 5,
+        "teacher": "Đ.T.T.Quỳnh",
+        "type": "LT",
+        "dateStart": "2027-02-25",
+        "dateEnd": "2027-05-20",
+        "raw": "Thứ 5, tiết 4 → 5, GV Đ.T.T.Quỳnh, 25/02/27 đến 20/05/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 3,
+        "end": 3,
+        "teacher": "Đ.T.T.Quỳnh",
+        "type": "LT",
+        "dateStart": "2027-03-04",
+        "dateEnd": "2027-04-22",
+        "raw": "Thứ 5, tiết 3 → 3, GV Đ.T.T.Quỳnh, 04/03/27 đến 22/04/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 13,
+        "end": 14,
+        "teacher": "Đ.T.T.Quỳnh",
+        "type": "LT",
+        "dateStart": "2027-04-01",
+        "dateEnd": "2027-04-08",
+        "raw": "Thứ 5, tiết 13 → 14, GV Đ.T.T.Quỳnh, 01/04/27 đến 08/04/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1341-08--",
+    "code": "INT1341",
+    "name": "Nhập môn trí tuệ nhân tạo",
+    "group": "08",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN07-B",
+    "capacity": 9,
+    "remaining": 9,
+    "slots": [
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 7,
+        "end": 7,
+        "teacher": "V.H.Thư",
+        "type": "LT",
+        "dateStart": "2027-01-14",
+        "dateEnd": "2027-01-28",
+        "raw": "Thứ 5, tiết 7 → 7, GV V.H.Thư, 14/01/27 đến 28/01/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 8,
+        "end": 9,
+        "teacher": "V.H.Thư",
+        "type": "LT",
+        "dateStart": "2027-01-14",
+        "dateEnd": "2027-01-28",
+        "raw": "Thứ 5, tiết 8 → 9, GV V.H.Thư, 14/01/27 đến 28/01/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 7,
+        "end": 7,
+        "teacher": "V.H.Thư",
+        "type": "LT",
+        "dateStart": "2027-02-25",
+        "dateEnd": "2027-05-06",
+        "raw": "Thứ 5, tiết 7 → 7, GV V.H.Thư, 25/02/27 đến 06/05/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 8,
+        "end": 9,
+        "teacher": "V.H.Thư",
+        "type": "LT",
+        "dateStart": "2027-02-25",
+        "dateEnd": "2027-05-13",
+        "raw": "Thứ 5, tiết 8 → 9, GV V.H.Thư, 25/02/27 đến 13/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1341-09--",
+    "code": "INT1341",
+    "name": "Nhập môn trí tuệ nhân tạo",
+    "group": "09",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN07-B",
+    "capacity": 9,
+    "remaining": 9,
+    "slots": [
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 10,
+        "end": 11,
+        "teacher": "Đ.T.T.Quỳnh",
+        "type": "LT",
+        "dateStart": "2027-01-14",
+        "dateEnd": "2027-01-28",
+        "raw": "Thứ 5, tiết 10 → 11, GV Đ.T.T.Quỳnh, 14/01/27 đến 28/01/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 12,
+        "end": 12,
+        "teacher": "Đ.T.T.Quỳnh",
+        "type": "LT",
+        "dateStart": "2027-01-14",
+        "dateEnd": "2027-01-28",
+        "raw": "Thứ 5, tiết 12 → 12, GV Đ.T.T.Quỳnh, 14/01/27 đến 28/01/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 10,
+        "end": 11,
+        "teacher": "Đ.T.T.Quỳnh",
+        "type": "LT",
+        "dateStart": "2027-02-25",
+        "dateEnd": "2027-05-13",
+        "raw": "Thứ 5, tiết 10 → 11, GV Đ.T.T.Quỳnh, 25/02/27 đến 13/05/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 12,
+        "end": 12,
+        "teacher": "Đ.T.T.Quỳnh",
+        "type": "LT",
+        "dateStart": "2027-02-25",
+        "dateEnd": "2027-05-06",
+        "raw": "Thứ 5, tiết 12 → 12, GV Đ.T.T.Quỳnh, 25/02/27 đến 06/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1341-10--",
+    "code": "INT1341",
+    "name": "Nhập môn trí tuệ nhân tạo",
+    "group": "10",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN07-B",
+    "capacity": 9,
+    "remaining": 9,
+    "slots": [
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 1,
+        "end": 2,
+        "teacher": "V.H.Thư",
+        "type": "LT",
+        "dateStart": "2027-01-13",
+        "dateEnd": "2027-01-27",
+        "raw": "Thứ 4, tiết 1 → 2, GV V.H.Thư, 13/01/27 đến 27/01/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 3,
+        "end": 3,
+        "teacher": "V.H.Thư",
+        "type": "LT",
+        "dateStart": "2027-01-13",
+        "dateEnd": "2027-01-27",
+        "raw": "Thứ 4, tiết 3 → 3, GV V.H.Thư, 13/01/27 đến 27/01/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 1,
+        "end": 2,
+        "teacher": "V.H.Thư",
+        "type": "LT",
+        "dateStart": "2027-02-24",
+        "dateEnd": "2027-05-19",
+        "raw": "Thứ 4, tiết 1 → 2, GV V.H.Thư, 24/02/27 đến 19/05/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 3,
+        "end": 3,
+        "teacher": "V.H.Thư",
+        "type": "LT",
+        "dateStart": "2027-02-24",
+        "dateEnd": "2027-02-24",
+        "raw": "Thứ 4, tiết 3 → 3, GV V.H.Thư, 24/02/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 13,
+        "end": 14,
+        "teacher": "V.H.Thư",
+        "type": "LT",
+        "dateStart": "2027-03-17",
+        "dateEnd": "2027-03-24",
+        "raw": "Thứ 4, tiết 13 → 14, GV V.H.Thư, 17/03/27 đến 24/03/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 3,
+        "end": 3,
+        "teacher": "V.H.Thư",
+        "type": "LT",
+        "dateStart": "2027-04-28",
+        "dateEnd": "2027-05-19",
+        "raw": "Thứ 4, tiết 3 → 3, GV V.H.Thư, 28/04/27 đến 19/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1341-11--",
+    "code": "INT1341",
+    "name": "Nhập môn trí tuệ nhân tạo",
+    "group": "11",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN07-B",
+    "capacity": 9,
+    "remaining": 9,
+    "slots": [
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 4,
+        "end": 5,
+        "teacher": "N.X.Đức",
+        "type": "LT",
+        "dateStart": "2027-01-13",
+        "dateEnd": "2027-01-27",
+        "raw": "Thứ 4, tiết 4 → 5, GV N.X.Đức, 13/01/27 đến 27/01/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 4,
+        "end": 5,
+        "teacher": "N.X.Đức",
+        "type": "LT",
+        "dateStart": "2027-02-24",
+        "dateEnd": "2027-05-19",
+        "raw": "Thứ 4, tiết 4 → 5, GV N.X.Đức, 24/02/27 đến 19/05/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 3,
+        "end": 3,
+        "teacher": "N.X.Đức",
+        "type": "LT",
+        "dateStart": "2027-03-03",
+        "dateEnd": "2027-04-21",
+        "raw": "Thứ 4, tiết 3 → 3, GV N.X.Đức, 03/03/27 đến 21/04/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 13,
+        "end": 14,
+        "teacher": "N.X.Đức",
+        "type": "LT",
+        "dateStart": "2027-03-31",
+        "dateEnd": "2027-04-07",
+        "raw": "Thứ 4, tiết 13 → 14, GV N.X.Đức, 31/03/27 đến 07/04/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1341-12--",
+    "code": "INT1341",
+    "name": "Nhập môn trí tuệ nhân tạo",
+    "group": "12",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN07-B",
+    "capacity": 9,
+    "remaining": 9,
+    "slots": [
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 7,
+        "end": 7,
+        "teacher": "V.T.Sinh",
+        "type": "LT",
+        "dateStart": "2027-01-13",
+        "dateEnd": "2027-01-27",
+        "raw": "Thứ 4, tiết 7 → 7, GV V.T.Sinh, 13/01/27 đến 27/01/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 8,
+        "end": 9,
+        "teacher": "V.T.Sinh",
+        "type": "LT",
+        "dateStart": "2027-01-13",
+        "dateEnd": "2027-01-27",
+        "raw": "Thứ 4, tiết 8 → 9, GV V.T.Sinh, 13/01/27 đến 27/01/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 7,
+        "end": 7,
+        "teacher": "V.T.Sinh",
+        "type": "LT",
+        "dateStart": "2027-02-24",
+        "dateEnd": "2027-05-05",
+        "raw": "Thứ 4, tiết 7 → 7, GV V.T.Sinh, 24/02/27 đến 05/05/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 8,
+        "end": 9,
+        "teacher": "V.T.Sinh",
+        "type": "LT",
+        "dateStart": "2027-02-24",
+        "dateEnd": "2027-05-12",
+        "raw": "Thứ 4, tiết 8 → 9, GV V.T.Sinh, 24/02/27 đến 12/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1341-13--",
+    "code": "INT1341",
+    "name": "Nhập môn trí tuệ nhân tạo",
+    "group": "13",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN07-B",
+    "capacity": 9,
+    "remaining": 9,
+    "slots": [
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 10,
+        "end": 11,
+        "teacher": "",
+        "type": "LT",
+        "dateStart": "2027-01-13",
+        "dateEnd": "2027-01-27",
+        "raw": "Thứ 4, tiết 10 → 11, 13/01/27 đến 27/01/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 12,
+        "end": 12,
+        "teacher": "",
+        "type": "LT",
+        "dateStart": "2027-01-13",
+        "dateEnd": "2027-01-27",
+        "raw": "Thứ 4, tiết 12 → 12, 13/01/27 đến 27/01/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 10,
+        "end": 11,
+        "teacher": "",
+        "type": "LT",
+        "dateStart": "2027-02-24",
+        "dateEnd": "2027-05-12",
+        "raw": "Thứ 4, tiết 10 → 11, 24/02/27 đến 12/05/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 12,
+        "end": 12,
+        "teacher": "",
+        "type": "LT",
+        "dateStart": "2027-02-24",
+        "dateEnd": "2027-05-05",
+        "raw": "Thứ 4, tiết 12 → 12, 24/02/27 đến 05/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1434-01-01",
+    "code": "INT1434",
+    "name": "Lập trình Web",
+    "group": "01",
+    "team": "01",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 5,
+    "remaining": 5,
+    "slots": [
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 1,
+        "end": 2,
+        "teacher": "N.Đ.Quân",
+        "type": "LT",
+        "dateStart": "2027-01-15",
+        "dateEnd": "2027-01-29",
+        "raw": "Thứ 6, tiết 1 → 2, GV N.Đ.Quân, 15/01/27 đến 29/01/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 3,
+        "end": 3,
+        "teacher": "N.Đ.Quân",
+        "type": "LT",
+        "dateStart": "2027-01-15",
+        "dateEnd": "2027-01-29",
+        "raw": "Thứ 6, tiết 3 → 3, GV N.Đ.Quân, 15/01/27 đến 29/01/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 1,
+        "end": 2,
+        "teacher": "N.Đ.Quân",
+        "type": "LT",
+        "dateStart": "2027-02-26",
+        "dateEnd": "2027-05-21",
+        "raw": "Thứ 6, tiết 1 → 2, GV N.Đ.Quân, 26/02/27 đến 21/05/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 3,
+        "end": 3,
+        "teacher": "N.Đ.Quân",
+        "type": "LT",
+        "dateStart": "2027-02-26",
+        "dateEnd": "2027-02-26",
+        "raw": "Thứ 6, tiết 3 → 3, GV N.Đ.Quân, 26/02/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 3,
+        "end": 3,
+        "teacher": "N.Đ.Quân",
+        "type": "LT",
+        "dateStart": "2027-04-30",
+        "dateEnd": "2027-05-07",
+        "raw": "Thứ 6, tiết 3 → 3, GV N.Đ.Quân, 30/04/27 đến 07/05/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 2,
+        "end": 5,
+        "teacher": "N.Đ.Quân",
+        "type": "TH",
+        "dateStart": "2027-03-13",
+        "dateEnd": "2027-03-13",
+        "raw": "Thứ 7, tiết 2 → 5, GV N.Đ.Quân, 13/03/27 (TH)"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 2,
+        "end": 5,
+        "teacher": "N.Đ.Quân",
+        "type": "TH",
+        "dateStart": "2027-03-27",
+        "dateEnd": "2027-03-27",
+        "raw": "Thứ 7, tiết 2 → 5, GV N.Đ.Quân, 27/03/27 (TH)"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 2,
+        "end": 5,
+        "teacher": "N.Đ.Quân",
+        "type": "TH",
+        "dateStart": "2027-04-10",
+        "dateEnd": "2027-04-10",
+        "raw": "Thứ 7, tiết 2 → 5, GV N.Đ.Quân, 10/04/27 (TH)"
+      }
+    ]
+  },
+  {
+    "id": "INT1434-02-01",
+    "code": "INT1434",
+    "name": "Lập trình Web",
+    "group": "02",
+    "team": "01",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 5,
+    "remaining": 5,
+    "slots": [
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 6,
+        "end": 9,
+        "teacher": "D.T.Đức",
+        "type": "TH",
+        "dateStart": "2027-03-18",
+        "dateEnd": "2027-03-18",
+        "raw": "Thứ 5, tiết 6 → 9, GV D.T.Đức, 18/03/27 (TH)"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 6,
+        "end": 9,
+        "teacher": "D.T.Đức",
+        "type": "TH",
+        "dateStart": "2027-04-01",
+        "dateEnd": "2027-04-01",
+        "raw": "Thứ 5, tiết 6 → 9, GV D.T.Đức, 01/04/27 (TH)"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 6,
+        "end": 9,
+        "teacher": "D.T.Đức",
+        "type": "TH",
+        "dateStart": "2027-04-15",
+        "dateEnd": "2027-04-15",
+        "raw": "Thứ 5, tiết 6 → 9, GV D.T.Đức, 15/04/27 (TH)"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 4,
+        "end": 5,
+        "teacher": "D.T.Đức",
+        "type": "LT",
+        "dateStart": "2027-01-15",
+        "dateEnd": "2027-01-29",
+        "raw": "Thứ 6, tiết 4 → 5, GV D.T.Đức, 15/01/27 đến 29/01/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 4,
+        "end": 5,
+        "teacher": "D.T.Đức",
+        "type": "LT",
+        "dateStart": "2027-02-26",
+        "dateEnd": "2027-05-14",
+        "raw": "Thứ 6, tiết 4 → 5, GV D.T.Đức, 26/02/27 đến 14/05/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 3,
+        "end": 3,
+        "teacher": "D.T.Đức",
+        "type": "LT",
+        "dateStart": "2027-03-05",
+        "dateEnd": "2027-04-23",
+        "raw": "Thứ 6, tiết 3 → 3, GV D.T.Đức, 05/03/27 đến 23/04/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1434-03-01",
+    "code": "INT1434",
+    "name": "Lập trình Web",
+    "group": "03",
+    "team": "01",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 5,
+    "remaining": 5,
+    "slots": [
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 2,
+        "end": 5,
+        "teacher": "Đ.Đ.Dương",
+        "type": "TH",
+        "dateStart": "2027-03-11",
+        "dateEnd": "2027-03-11",
+        "raw": "Thứ 5, tiết 2 → 5, GV Đ.Đ.Dương, 11/03/27 (TH)"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 2,
+        "end": 5,
+        "teacher": "Đ.Đ.Dương",
+        "type": "TH",
+        "dateStart": "2027-03-25",
+        "dateEnd": "2027-03-25",
+        "raw": "Thứ 5, tiết 2 → 5, GV Đ.Đ.Dương, 25/03/27 (TH)"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 2,
+        "end": 5,
+        "teacher": "Đ.Đ.Dương",
+        "type": "TH",
+        "dateStart": "2027-04-08",
+        "dateEnd": "2027-04-08",
+        "raw": "Thứ 5, tiết 2 → 5, GV Đ.Đ.Dương, 08/04/27 (TH)"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 7,
+        "end": 7,
+        "teacher": "Đ.Đ.Dương",
+        "type": "LT",
+        "dateStart": "2027-01-15",
+        "dateEnd": "2027-01-29",
+        "raw": "Thứ 6, tiết 7 → 7, GV Đ.Đ.Dương, 15/01/27 đến 29/01/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 8,
+        "end": 9,
+        "teacher": "Đ.Đ.Dương",
+        "type": "LT",
+        "dateStart": "2027-01-15",
+        "dateEnd": "2027-01-29",
+        "raw": "Thứ 6, tiết 8 → 9, GV Đ.Đ.Dương, 15/01/27 đến 29/01/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 7,
+        "end": 7,
+        "teacher": "Đ.Đ.Dương",
+        "type": "LT",
+        "dateStart": "2027-02-26",
+        "dateEnd": "2027-04-23",
+        "raw": "Thứ 6, tiết 7 → 7, GV Đ.Đ.Dương, 26/02/27 đến 23/04/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 8,
+        "end": 9,
+        "teacher": "Đ.Đ.Dương",
+        "type": "LT",
+        "dateStart": "2027-02-26",
+        "dateEnd": "2027-04-30",
+        "raw": "Thứ 6, tiết 8 → 9, GV Đ.Đ.Dương, 26/02/27 đến 30/04/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1434-04-01",
+    "code": "INT1434",
+    "name": "Lập trình Web",
+    "group": "04",
+    "team": "01",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 5,
+    "remaining": 5,
+    "slots": [
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 10,
+        "end": 11,
+        "teacher": "Đ.Đ.Dương",
+        "type": "LT",
+        "dateStart": "2027-01-15",
+        "dateEnd": "2027-01-29",
+        "raw": "Thứ 6, tiết 10 → 11, GV Đ.Đ.Dương, 15/01/27 đến 29/01/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 12,
+        "end": 12,
+        "teacher": "Đ.Đ.Dương",
+        "type": "LT",
+        "dateStart": "2027-01-15",
+        "dateEnd": "2027-01-29",
+        "raw": "Thứ 6, tiết 12 → 12, GV Đ.Đ.Dương, 15/01/27 đến 29/01/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 10,
+        "end": 11,
+        "teacher": "Đ.Đ.Dương",
+        "type": "LT",
+        "dateStart": "2027-02-26",
+        "dateEnd": "2027-04-30",
+        "raw": "Thứ 6, tiết 10 → 11, GV Đ.Đ.Dương, 26/02/27 đến 30/04/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 12,
+        "end": 12,
+        "teacher": "Đ.Đ.Dương",
+        "type": "LT",
+        "dateStart": "2027-02-26",
+        "dateEnd": "2027-04-23",
+        "raw": "Thứ 6, tiết 12 → 12, GV Đ.Đ.Dương, 26/02/27 đến 23/04/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 7,
+        "end": 10,
+        "teacher": "Đ.Đ.Dương",
+        "type": "TH",
+        "dateStart": "2027-03-13",
+        "dateEnd": "2027-03-13",
+        "raw": "Thứ 7, tiết 7 → 10, GV Đ.Đ.Dương, 13/03/27 (TH)"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 7,
+        "end": 10,
+        "teacher": "Đ.Đ.Dương",
+        "type": "TH",
+        "dateStart": "2027-03-27",
+        "dateEnd": "2027-03-27",
+        "raw": "Thứ 7, tiết 7 → 10, GV Đ.Đ.Dương, 27/03/27 (TH)"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 7,
+        "end": 10,
+        "teacher": "Đ.Đ.Dương",
+        "type": "TH",
+        "dateStart": "2027-04-10",
+        "dateEnd": "2027-04-10",
+        "raw": "Thứ 7, tiết 7 → 10, GV Đ.Đ.Dương, 10/04/27 (TH)"
+      }
+    ]
+  },
+  {
+    "id": "INT1434-05-01",
+    "code": "INT1434",
+    "name": "Lập trình Web",
+    "group": "05",
+    "team": "01",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 5,
+    "remaining": 5,
+    "slots": [
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 1,
+        "end": 2,
+        "teacher": "D.T.Đức",
+        "type": "LT",
+        "dateStart": "2027-01-11",
+        "dateEnd": "2027-01-25",
+        "raw": "Thứ 2, tiết 1 → 2, GV D.T.Đức, 11/01/27 đến 25/01/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 3,
+        "end": 3,
+        "teacher": "D.T.Đức",
+        "type": "LT",
+        "dateStart": "2027-01-11",
+        "dateEnd": "2027-01-25",
+        "raw": "Thứ 2, tiết 3 → 3, GV D.T.Đức, 11/01/27 đến 25/01/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 1,
+        "end": 2,
+        "teacher": "D.T.Đức",
+        "type": "LT",
+        "dateStart": "2027-02-22",
+        "dateEnd": "2027-05-17",
+        "raw": "Thứ 2, tiết 1 → 2, GV D.T.Đức, 22/02/27 đến 17/05/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 3,
+        "end": 3,
+        "teacher": "D.T.Đức",
+        "type": "LT",
+        "dateStart": "2027-02-22",
+        "dateEnd": "2027-02-22",
+        "raw": "Thứ 2, tiết 3 → 3, GV D.T.Đức, 22/02/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 3,
+        "end": 3,
+        "teacher": "D.T.Đức",
+        "type": "LT",
+        "dateStart": "2027-04-26",
+        "dateEnd": "2027-05-03",
+        "raw": "Thứ 2, tiết 3 → 3, GV D.T.Đức, 26/04/27 đến 03/05/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 6,
+        "end": 9,
+        "teacher": "D.T.Đức",
+        "type": "TH",
+        "dateStart": "2027-03-30",
+        "dateEnd": "2027-03-30",
+        "raw": "Thứ 3, tiết 6 → 9, GV D.T.Đức, 30/03/27 (TH)"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 6,
+        "end": 9,
+        "teacher": "D.T.Đức",
+        "type": "TH",
+        "dateStart": "2027-04-13",
+        "dateEnd": "2027-04-13",
+        "raw": "Thứ 3, tiết 6 → 9, GV D.T.Đức, 13/04/27 (TH)"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 6,
+        "end": 9,
+        "teacher": "D.T.Đức",
+        "type": "TH",
+        "dateStart": "2027-04-27",
+        "dateEnd": "2027-04-27",
+        "raw": "Thứ 3, tiết 6 → 9, GV D.T.Đức, 27/04/27 (TH)"
+      }
+    ]
+  },
+  {
+    "id": "INT1434-06-01",
+    "code": "INT1434",
+    "name": "Lập trình Web",
+    "group": "06",
+    "team": "01",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 5,
+    "remaining": 5,
+    "slots": [
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 4,
+        "end": 5,
+        "teacher": "D.T.Đức",
+        "type": "LT",
+        "dateStart": "2027-01-11",
+        "dateEnd": "2027-01-25",
+        "raw": "Thứ 2, tiết 4 → 5, GV D.T.Đức, 11/01/27 đến 25/01/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 4,
+        "end": 5,
+        "teacher": "D.T.Đức",
+        "type": "LT",
+        "dateStart": "2027-02-22",
+        "dateEnd": "2027-05-10",
+        "raw": "Thứ 2, tiết 4 → 5, GV D.T.Đức, 22/02/27 đến 10/05/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 3,
+        "end": 3,
+        "teacher": "D.T.Đức",
+        "type": "LT",
+        "dateStart": "2027-03-01",
+        "dateEnd": "2027-04-19",
+        "raw": "Thứ 2, tiết 3 → 3, GV D.T.Đức, 01/03/27 đến 19/04/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 6,
+        "end": 9,
+        "teacher": "D.T.Đức",
+        "type": "TH",
+        "dateStart": "2027-04-06",
+        "dateEnd": "2027-04-06",
+        "raw": "Thứ 3, tiết 6 → 9, GV D.T.Đức, 06/04/27 (TH)"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 6,
+        "end": 9,
+        "teacher": "D.T.Đức",
+        "type": "TH",
+        "dateStart": "2027-04-20",
+        "dateEnd": "2027-04-20",
+        "raw": "Thứ 3, tiết 6 → 9, GV D.T.Đức, 20/04/27 (TH)"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 6,
+        "end": 9,
+        "teacher": "D.T.Đức",
+        "type": "TH",
+        "dateStart": "2027-05-04",
+        "dateEnd": "2027-05-04",
+        "raw": "Thứ 3, tiết 6 → 9, GV D.T.Đức, 04/05/27 (TH)"
+      }
+    ]
+  },
+  {
+    "id": "INT1434-07-01",
+    "code": "INT1434",
+    "name": "Lập trình Web",
+    "group": "07",
+    "team": "01",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 5,
+    "remaining": 5,
+    "slots": [
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 7,
+        "end": 7,
+        "teacher": "N.Q.Uy",
+        "type": "LT",
+        "dateStart": "2027-01-11",
+        "dateEnd": "2027-01-25",
+        "raw": "Thứ 2, tiết 7 → 7, GV N.Q.Uy, 11/01/27 đến 25/01/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 8,
+        "end": 9,
+        "teacher": "N.Q.Uy",
+        "type": "LT",
+        "dateStart": "2027-01-11",
+        "dateEnd": "2027-01-25",
+        "raw": "Thứ 2, tiết 8 → 9, GV N.Q.Uy, 11/01/27 đến 25/01/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 7,
+        "end": 7,
+        "teacher": "N.Q.Uy",
+        "type": "LT",
+        "dateStart": "2027-02-22",
+        "dateEnd": "2027-04-19",
+        "raw": "Thứ 2, tiết 7 → 7, GV N.Q.Uy, 22/02/27 đến 19/04/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 8,
+        "end": 9,
+        "teacher": "N.Q.Uy",
+        "type": "LT",
+        "dateStart": "2027-02-22",
+        "dateEnd": "2027-04-26",
+        "raw": "Thứ 2, tiết 8 → 9, GV N.Q.Uy, 22/02/27 đến 26/04/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 2,
+        "end": 5,
+        "teacher": "N.Q.Uy",
+        "type": "TH",
+        "dateStart": "2027-03-10",
+        "dateEnd": "2027-03-10",
+        "raw": "Thứ 4, tiết 2 → 5, GV N.Q.Uy, 10/03/27 (TH)"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 2,
+        "end": 5,
+        "teacher": "N.Q.Uy",
+        "type": "TH",
+        "dateStart": "2027-03-24",
+        "dateEnd": "2027-03-24",
+        "raw": "Thứ 4, tiết 2 → 5, GV N.Q.Uy, 24/03/27 (TH)"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 2,
+        "end": 5,
+        "teacher": "N.Q.Uy",
+        "type": "TH",
+        "dateStart": "2027-04-07",
+        "dateEnd": "2027-04-07",
+        "raw": "Thứ 4, tiết 2 → 5, GV N.Q.Uy, 07/04/27 (TH)"
+      }
+    ]
+  },
+  {
+    "id": "INT1434-08-01",
+    "code": "INT1434",
+    "name": "Lập trình Web",
+    "group": "08",
+    "team": "01",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 5,
+    "remaining": 5,
+    "slots": [
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 10,
+        "end": 11,
+        "teacher": "N.Q.Uy",
+        "type": "LT",
+        "dateStart": "2027-01-11",
+        "dateEnd": "2027-01-25",
+        "raw": "Thứ 2, tiết 10 → 11, GV N.Q.Uy, 11/01/27 đến 25/01/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 12,
+        "end": 12,
+        "teacher": "N.Q.Uy",
+        "type": "LT",
+        "dateStart": "2027-01-11",
+        "dateEnd": "2027-01-25",
+        "raw": "Thứ 2, tiết 12 → 12, GV N.Q.Uy, 11/01/27 đến 25/01/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 10,
+        "end": 11,
+        "teacher": "N.Q.Uy",
+        "type": "LT",
+        "dateStart": "2027-02-22",
+        "dateEnd": "2027-04-26",
+        "raw": "Thứ 2, tiết 10 → 11, GV N.Q.Uy, 22/02/27 đến 26/04/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 12,
+        "end": 12,
+        "teacher": "N.Q.Uy",
+        "type": "LT",
+        "dateStart": "2027-02-22",
+        "dateEnd": "2027-04-19",
+        "raw": "Thứ 2, tiết 12 → 12, GV N.Q.Uy, 22/02/27 đến 19/04/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 6,
+        "end": 9,
+        "teacher": "N.Q.Uy",
+        "type": "TH",
+        "dateStart": "2027-03-17",
+        "dateEnd": "2027-03-17",
+        "raw": "Thứ 4, tiết 6 → 9, GV N.Q.Uy, 17/03/27 (TH)"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 6,
+        "end": 9,
+        "teacher": "N.Q.Uy",
+        "type": "TH",
+        "dateStart": "2027-03-31",
+        "dateEnd": "2027-03-31",
+        "raw": "Thứ 4, tiết 6 → 9, GV N.Q.Uy, 31/03/27 (TH)"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 6,
+        "end": 9,
+        "teacher": "N.Q.Uy",
+        "type": "TH",
+        "dateStart": "2027-04-14",
+        "dateEnd": "2027-04-14",
+        "raw": "Thứ 4, tiết 6 → 9, GV N.Q.Uy, 14/04/27 (TH)"
+      }
+    ]
+  },
+  {
+    "id": "INT1434-01-02",
+    "code": "INT1434",
+    "name": "Lập trình Web",
+    "group": "01",
+    "team": "02",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 5,
+    "remaining": 5,
+    "slots": [
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 1,
+        "end": 2,
+        "teacher": "N.Đ.Quân",
+        "type": "LT",
+        "dateStart": "2027-01-15",
+        "dateEnd": "2027-01-29",
+        "raw": "Thứ 6, tiết 1 → 2, GV N.Đ.Quân, 15/01/27 đến 29/01/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 3,
+        "end": 3,
+        "teacher": "N.Đ.Quân",
+        "type": "LT",
+        "dateStart": "2027-01-15",
+        "dateEnd": "2027-01-29",
+        "raw": "Thứ 6, tiết 3 → 3, GV N.Đ.Quân, 15/01/27 đến 29/01/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 1,
+        "end": 2,
+        "teacher": "N.Đ.Quân",
+        "type": "LT",
+        "dateStart": "2027-02-26",
+        "dateEnd": "2027-05-21",
+        "raw": "Thứ 6, tiết 1 → 2, GV N.Đ.Quân, 26/02/27 đến 21/05/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 3,
+        "end": 3,
+        "teacher": "N.Đ.Quân",
+        "type": "LT",
+        "dateStart": "2027-02-26",
+        "dateEnd": "2027-02-26",
+        "raw": "Thứ 6, tiết 3 → 3, GV N.Đ.Quân, 26/02/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 3,
+        "end": 3,
+        "teacher": "N.Đ.Quân",
+        "type": "LT",
+        "dateStart": "2027-04-30",
+        "dateEnd": "2027-05-07",
+        "raw": "Thứ 6, tiết 3 → 3, GV N.Đ.Quân, 30/04/27 đến 07/05/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 2,
+        "end": 5,
+        "teacher": "N.Đ.Quân",
+        "type": "TH",
+        "dateStart": "2027-03-20",
+        "dateEnd": "2027-03-20",
+        "raw": "Thứ 7, tiết 2 → 5, GV N.Đ.Quân, 20/03/27 (TH)"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 2,
+        "end": 5,
+        "teacher": "N.Đ.Quân",
+        "type": "TH",
+        "dateStart": "2027-04-03",
+        "dateEnd": "2027-04-03",
+        "raw": "Thứ 7, tiết 2 → 5, GV N.Đ.Quân, 03/04/27 (TH)"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 2,
+        "end": 5,
+        "teacher": "N.Đ.Quân",
+        "type": "TH",
+        "dateStart": "2027-04-24",
+        "dateEnd": "2027-04-24",
+        "raw": "Thứ 7, tiết 2 → 5, GV N.Đ.Quân, 24/04/27 (TH)"
+      }
+    ]
+  },
+  {
+    "id": "INT1434-02-02",
+    "code": "INT1434",
+    "name": "Lập trình Web",
+    "group": "02",
+    "team": "02",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 5,
+    "remaining": 5,
+    "slots": [
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 10,
+        "end": 13,
+        "teacher": "D.T.Đức",
+        "type": "TH",
+        "dateStart": "2027-03-18",
+        "dateEnd": "2027-03-18",
+        "raw": "Thứ 5, tiết 10 → 13, GV D.T.Đức, 18/03/27 (TH)"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 10,
+        "end": 13,
+        "teacher": "D.T.Đức",
+        "type": "TH",
+        "dateStart": "2027-04-01",
+        "dateEnd": "2027-04-01",
+        "raw": "Thứ 5, tiết 10 → 13, GV D.T.Đức, 01/04/27 (TH)"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 10,
+        "end": 13,
+        "teacher": "D.T.Đức",
+        "type": "TH",
+        "dateStart": "2027-04-15",
+        "dateEnd": "2027-04-15",
+        "raw": "Thứ 5, tiết 10 → 13, GV D.T.Đức, 15/04/27 (TH)"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 4,
+        "end": 5,
+        "teacher": "D.T.Đức",
+        "type": "LT",
+        "dateStart": "2027-01-15",
+        "dateEnd": "2027-01-29",
+        "raw": "Thứ 6, tiết 4 → 5, GV D.T.Đức, 15/01/27 đến 29/01/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 4,
+        "end": 5,
+        "teacher": "D.T.Đức",
+        "type": "LT",
+        "dateStart": "2027-02-26",
+        "dateEnd": "2027-05-14",
+        "raw": "Thứ 6, tiết 4 → 5, GV D.T.Đức, 26/02/27 đến 14/05/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 3,
+        "end": 3,
+        "teacher": "D.T.Đức",
+        "type": "LT",
+        "dateStart": "2027-03-05",
+        "dateEnd": "2027-04-23",
+        "raw": "Thứ 6, tiết 3 → 3, GV D.T.Đức, 05/03/27 đến 23/04/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1434-03-02",
+    "code": "INT1434",
+    "name": "Lập trình Web",
+    "group": "03",
+    "team": "02",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 5,
+    "remaining": 5,
+    "slots": [
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 2,
+        "end": 5,
+        "teacher": "Đ.Đ.Dương",
+        "type": "TH",
+        "dateStart": "2027-03-18",
+        "dateEnd": "2027-03-18",
+        "raw": "Thứ 5, tiết 2 → 5, GV Đ.Đ.Dương, 18/03/27 (TH)"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 2,
+        "end": 5,
+        "teacher": "Đ.Đ.Dương",
+        "type": "TH",
+        "dateStart": "2027-04-01",
+        "dateEnd": "2027-04-01",
+        "raw": "Thứ 5, tiết 2 → 5, GV Đ.Đ.Dương, 01/04/27 (TH)"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 2,
+        "end": 5,
+        "teacher": "Đ.Đ.Dương",
+        "type": "TH",
+        "dateStart": "2027-04-15",
+        "dateEnd": "2027-04-15",
+        "raw": "Thứ 5, tiết 2 → 5, GV Đ.Đ.Dương, 15/04/27 (TH)"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 7,
+        "end": 7,
+        "teacher": "Đ.Đ.Dương",
+        "type": "LT",
+        "dateStart": "2027-01-15",
+        "dateEnd": "2027-01-29",
+        "raw": "Thứ 6, tiết 7 → 7, GV Đ.Đ.Dương, 15/01/27 đến 29/01/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 8,
+        "end": 9,
+        "teacher": "Đ.Đ.Dương",
+        "type": "LT",
+        "dateStart": "2027-01-15",
+        "dateEnd": "2027-01-29",
+        "raw": "Thứ 6, tiết 8 → 9, GV Đ.Đ.Dương, 15/01/27 đến 29/01/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 7,
+        "end": 7,
+        "teacher": "Đ.Đ.Dương",
+        "type": "LT",
+        "dateStart": "2027-02-26",
+        "dateEnd": "2027-04-23",
+        "raw": "Thứ 6, tiết 7 → 7, GV Đ.Đ.Dương, 26/02/27 đến 23/04/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 8,
+        "end": 9,
+        "teacher": "Đ.Đ.Dương",
+        "type": "LT",
+        "dateStart": "2027-02-26",
+        "dateEnd": "2027-04-30",
+        "raw": "Thứ 6, tiết 8 → 9, GV Đ.Đ.Dương, 26/02/27 đến 30/04/27"
+      }
+    ]
+  },
+  {
+    "id": "INT1434-04-02",
+    "code": "INT1434",
+    "name": "Lập trình Web",
+    "group": "04",
+    "team": "02",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 5,
+    "remaining": 5,
+    "slots": [
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 10,
+        "end": 11,
+        "teacher": "Đ.Đ.Dương",
+        "type": "LT",
+        "dateStart": "2027-01-15",
+        "dateEnd": "2027-01-29",
+        "raw": "Thứ 6, tiết 10 → 11, GV Đ.Đ.Dương, 15/01/27 đến 29/01/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 12,
+        "end": 12,
+        "teacher": "Đ.Đ.Dương",
+        "type": "LT",
+        "dateStart": "2027-01-15",
+        "dateEnd": "2027-01-29",
+        "raw": "Thứ 6, tiết 12 → 12, GV Đ.Đ.Dương, 15/01/27 đến 29/01/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 10,
+        "end": 11,
+        "teacher": "Đ.Đ.Dương",
+        "type": "LT",
+        "dateStart": "2027-02-26",
+        "dateEnd": "2027-04-30",
+        "raw": "Thứ 6, tiết 10 → 11, GV Đ.Đ.Dương, 26/02/27 đến 30/04/27"
+      },
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 12,
+        "end": 12,
+        "teacher": "Đ.Đ.Dương",
+        "type": "LT",
+        "dateStart": "2027-02-26",
+        "dateEnd": "2027-04-23",
+        "raw": "Thứ 6, tiết 12 → 12, GV Đ.Đ.Dương, 26/02/27 đến 23/04/27"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 7,
+        "end": 10,
+        "teacher": "Đ.Đ.Dương",
+        "type": "TH",
+        "dateStart": "2027-03-20",
+        "dateEnd": "2027-03-20",
+        "raw": "Thứ 7, tiết 7 → 10, GV Đ.Đ.Dương, 20/03/27 (TH)"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 7,
+        "end": 10,
+        "teacher": "Đ.Đ.Dương",
+        "type": "TH",
+        "dateStart": "2027-04-03",
+        "dateEnd": "2027-04-03",
+        "raw": "Thứ 7, tiết 7 → 10, GV Đ.Đ.Dương, 03/04/27 (TH)"
+      },
+      {
+        "day": 5,
+        "dayLabel": "Thứ 7",
+        "start": 7,
+        "end": 10,
+        "teacher": "Đ.Đ.Dương",
+        "type": "TH",
+        "dateStart": "2027-04-24",
+        "dateEnd": "2027-04-24",
+        "raw": "Thứ 7, tiết 7 → 10, GV Đ.Đ.Dương, 24/04/27 (TH)"
+      }
+    ]
+  },
+  {
+    "id": "INT1434-05-02",
+    "code": "INT1434",
+    "name": "Lập trình Web",
+    "group": "05",
+    "team": "02",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 5,
+    "remaining": 5,
+    "slots": [
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 1,
+        "end": 2,
+        "teacher": "D.T.Đức",
+        "type": "LT",
+        "dateStart": "2027-01-11",
+        "dateEnd": "2027-01-25",
+        "raw": "Thứ 2, tiết 1 → 2, GV D.T.Đức, 11/01/27 đến 25/01/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 3,
+        "end": 3,
+        "teacher": "D.T.Đức",
+        "type": "LT",
+        "dateStart": "2027-01-11",
+        "dateEnd": "2027-01-25",
+        "raw": "Thứ 2, tiết 3 → 3, GV D.T.Đức, 11/01/27 đến 25/01/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 1,
+        "end": 2,
+        "teacher": "D.T.Đức",
+        "type": "LT",
+        "dateStart": "2027-02-22",
+        "dateEnd": "2027-05-17",
+        "raw": "Thứ 2, tiết 1 → 2, GV D.T.Đức, 22/02/27 đến 17/05/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 3,
+        "end": 3,
+        "teacher": "D.T.Đức",
+        "type": "LT",
+        "dateStart": "2027-02-22",
+        "dateEnd": "2027-02-22",
+        "raw": "Thứ 2, tiết 3 → 3, GV D.T.Đức, 22/02/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 3,
+        "end": 3,
+        "teacher": "D.T.Đức",
+        "type": "LT",
+        "dateStart": "2027-04-26",
+        "dateEnd": "2027-05-03",
+        "raw": "Thứ 2, tiết 3 → 3, GV D.T.Đức, 26/04/27 đến 03/05/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 10,
+        "end": 13,
+        "teacher": "D.T.Đức",
+        "type": "TH",
+        "dateStart": "2027-03-30",
+        "dateEnd": "2027-03-30",
+        "raw": "Thứ 3, tiết 10 → 13, GV D.T.Đức, 30/03/27 (TH)"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 10,
+        "end": 13,
+        "teacher": "D.T.Đức",
+        "type": "TH",
+        "dateStart": "2027-04-13",
+        "dateEnd": "2027-04-13",
+        "raw": "Thứ 3, tiết 10 → 13, GV D.T.Đức, 13/04/27 (TH)"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 10,
+        "end": 13,
+        "teacher": "D.T.Đức",
+        "type": "TH",
+        "dateStart": "2027-04-27",
+        "dateEnd": "2027-04-27",
+        "raw": "Thứ 3, tiết 10 → 13, GV D.T.Đức, 27/04/27 (TH)"
+      }
+    ]
+  },
+  {
+    "id": "INT1434-06-02",
+    "code": "INT1434",
+    "name": "Lập trình Web",
+    "group": "06",
+    "team": "02",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 5,
+    "remaining": 5,
+    "slots": [
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 4,
+        "end": 5,
+        "teacher": "D.T.Đức",
+        "type": "LT",
+        "dateStart": "2027-01-11",
+        "dateEnd": "2027-01-25",
+        "raw": "Thứ 2, tiết 4 → 5, GV D.T.Đức, 11/01/27 đến 25/01/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 4,
+        "end": 5,
+        "teacher": "D.T.Đức",
+        "type": "LT",
+        "dateStart": "2027-02-22",
+        "dateEnd": "2027-05-10",
+        "raw": "Thứ 2, tiết 4 → 5, GV D.T.Đức, 22/02/27 đến 10/05/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 3,
+        "end": 3,
+        "teacher": "D.T.Đức",
+        "type": "LT",
+        "dateStart": "2027-03-01",
+        "dateEnd": "2027-04-19",
+        "raw": "Thứ 2, tiết 3 → 3, GV D.T.Đức, 01/03/27 đến 19/04/27"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 10,
+        "end": 13,
+        "teacher": "D.T.Đức",
+        "type": "TH",
+        "dateStart": "2027-04-06",
+        "dateEnd": "2027-04-06",
+        "raw": "Thứ 3, tiết 10 → 13, GV D.T.Đức, 06/04/27 (TH)"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 10,
+        "end": 13,
+        "teacher": "D.T.Đức",
+        "type": "TH",
+        "dateStart": "2027-04-20",
+        "dateEnd": "2027-04-20",
+        "raw": "Thứ 3, tiết 10 → 13, GV D.T.Đức, 20/04/27 (TH)"
+      },
+      {
+        "day": 1,
+        "dayLabel": "Thứ 3",
+        "start": 10,
+        "end": 13,
+        "teacher": "D.T.Đức",
+        "type": "TH",
+        "dateStart": "2027-05-04",
+        "dateEnd": "2027-05-04",
+        "raw": "Thứ 3, tiết 10 → 13, GV D.T.Đức, 04/05/27 (TH)"
+      }
+    ]
+  },
+  {
+    "id": "INT1434-07-02",
+    "code": "INT1434",
+    "name": "Lập trình Web",
+    "group": "07",
+    "team": "02",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 5,
+    "remaining": 5,
+    "slots": [
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 7,
+        "end": 7,
+        "teacher": "N.Q.Uy",
+        "type": "LT",
+        "dateStart": "2027-01-11",
+        "dateEnd": "2027-01-25",
+        "raw": "Thứ 2, tiết 7 → 7, GV N.Q.Uy, 11/01/27 đến 25/01/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 8,
+        "end": 9,
+        "teacher": "N.Q.Uy",
+        "type": "LT",
+        "dateStart": "2027-01-11",
+        "dateEnd": "2027-01-25",
+        "raw": "Thứ 2, tiết 8 → 9, GV N.Q.Uy, 11/01/27 đến 25/01/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 7,
+        "end": 7,
+        "teacher": "N.Q.Uy",
+        "type": "LT",
+        "dateStart": "2027-02-22",
+        "dateEnd": "2027-04-19",
+        "raw": "Thứ 2, tiết 7 → 7, GV N.Q.Uy, 22/02/27 đến 19/04/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 8,
+        "end": 9,
+        "teacher": "N.Q.Uy",
+        "type": "LT",
+        "dateStart": "2027-02-22",
+        "dateEnd": "2027-04-26",
+        "raw": "Thứ 2, tiết 8 → 9, GV N.Q.Uy, 22/02/27 đến 26/04/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 2,
+        "end": 5,
+        "teacher": "N.Q.Uy",
+        "type": "TH",
+        "dateStart": "2027-03-17",
+        "dateEnd": "2027-03-17",
+        "raw": "Thứ 4, tiết 2 → 5, GV N.Q.Uy, 17/03/27 (TH)"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 2,
+        "end": 5,
+        "teacher": "N.Q.Uy",
+        "type": "TH",
+        "dateStart": "2027-03-31",
+        "dateEnd": "2027-03-31",
+        "raw": "Thứ 4, tiết 2 → 5, GV N.Q.Uy, 31/03/27 (TH)"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 2,
+        "end": 5,
+        "teacher": "N.Q.Uy",
+        "type": "TH",
+        "dateStart": "2027-04-14",
+        "dateEnd": "2027-04-14",
+        "raw": "Thứ 4, tiết 2 → 5, GV N.Q.Uy, 14/04/27 (TH)"
+      }
+    ]
+  },
+  {
+    "id": "INT1434-08-02",
+    "code": "INT1434",
+    "name": "Lập trình Web",
+    "group": "08",
+    "team": "02",
+    "credits": 3,
+    "class": "D24CQCN11-B",
+    "capacity": 5,
+    "remaining": 5,
+    "slots": [
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 10,
+        "end": 11,
+        "teacher": "N.Q.Uy",
+        "type": "LT",
+        "dateStart": "2027-01-11",
+        "dateEnd": "2027-01-25",
+        "raw": "Thứ 2, tiết 10 → 11, GV N.Q.Uy, 11/01/27 đến 25/01/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 12,
+        "end": 12,
+        "teacher": "N.Q.Uy",
+        "type": "LT",
+        "dateStart": "2027-01-11",
+        "dateEnd": "2027-01-25",
+        "raw": "Thứ 2, tiết 12 → 12, GV N.Q.Uy, 11/01/27 đến 25/01/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 10,
+        "end": 11,
+        "teacher": "N.Q.Uy",
+        "type": "LT",
+        "dateStart": "2027-02-22",
+        "dateEnd": "2027-04-26",
+        "raw": "Thứ 2, tiết 10 → 11, GV N.Q.Uy, 22/02/27 đến 26/04/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 12,
+        "end": 12,
+        "teacher": "N.Q.Uy",
+        "type": "LT",
+        "dateStart": "2027-02-22",
+        "dateEnd": "2027-04-19",
+        "raw": "Thứ 2, tiết 12 → 12, GV N.Q.Uy, 22/02/27 đến 19/04/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 10,
+        "end": 13,
+        "teacher": "N.Q.Uy",
+        "type": "TH",
+        "dateStart": "2027-03-17",
+        "dateEnd": "2027-03-17",
+        "raw": "Thứ 4, tiết 10 → 13, GV N.Q.Uy, 17/03/27 (TH)"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 10,
+        "end": 13,
+        "teacher": "N.Q.Uy",
+        "type": "TH",
+        "dateStart": "2027-03-31",
+        "dateEnd": "2027-03-31",
+        "raw": "Thứ 4, tiết 10 → 13, GV N.Q.Uy, 31/03/27 (TH)"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 10,
+        "end": 13,
+        "teacher": "N.Q.Uy",
+        "type": "TH",
+        "dateStart": "2027-04-14",
+        "dateEnd": "2027-04-14",
+        "raw": "Thứ 4, tiết 10 → 13, GV N.Q.Uy, 14/04/27 (TH)"
+      }
+    ]
+  },
+  {
+    "id": "INT13146-V7--",
+    "code": "INT13146",
+    "name": "Xử lý ảnh",
+    "group": "V7",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN03-B",
+    "capacity": 30,
+    "remaining": 30,
+    "slots": [
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 10,
+        "end": 11,
+        "teacher": "N.T.Khánh",
+        "type": "LT",
+        "dateStart": "2027-01-11",
+        "dateEnd": "2027-01-25",
+        "raw": "Thứ 2, tiết 10 → 11, GV N.T.Khánh, 11/01/27 đến 25/01/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 12,
+        "end": 12,
+        "teacher": "N.T.Khánh",
+        "type": "LT",
+        "dateStart": "2027-01-11",
+        "dateEnd": "2027-01-25",
+        "raw": "Thứ 2, tiết 12 → 12, GV N.T.Khánh, 11/01/27 đến 25/01/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 10,
+        "end": 11,
+        "teacher": "N.T.Khánh",
+        "type": "LT",
+        "dateStart": "2027-02-22",
+        "dateEnd": "2027-05-10",
+        "raw": "Thứ 2, tiết 10 → 11, GV N.T.Khánh, 22/02/27 đến 10/05/27"
+      },
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 12,
+        "end": 12,
+        "teacher": "N.T.Khánh",
+        "type": "LT",
+        "dateStart": "2027-02-22",
+        "dateEnd": "2027-05-03",
+        "raw": "Thứ 2, tiết 12 → 12, GV N.T.Khánh, 22/02/27 đến 03/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT13187-01--",
+    "code": "INT13187",
+    "name": "Thực tập cơ sở",
+    "group": "01",
+    "team": "-",
+    "credits": 4,
+    "class": "D24CQCN11-B",
+    "capacity": 15,
+    "remaining": 15,
+    "slots": [
+      {
+        "day": 6,
+        "dayLabel": "Chủ nhật",
+        "start": 1,
+        "end": 2,
+        "teacher": "",
+        "type": "LT",
+        "dateStart": "2027-01-17",
+        "dateEnd": "2027-01-17",
+        "raw": "Chủ nhật, tiết 1 → 2, 17/01/27"
+      }
+    ]
+  },
+  {
+    "id": "INT13187-02--",
+    "code": "INT13187",
+    "name": "Thực tập cơ sở",
+    "group": "02",
+    "team": "-",
+    "credits": 4,
+    "class": "D24CQCN11-B",
+    "capacity": 15,
+    "remaining": 15,
+    "slots": [
+      {
+        "day": 6,
+        "dayLabel": "Chủ nhật",
+        "start": 1,
+        "end": 2,
+        "teacher": "",
+        "type": "LT",
+        "dateStart": "2027-01-17",
+        "dateEnd": "2027-01-17",
+        "raw": "Chủ nhật, tiết 1 → 2, 17/01/27"
+      }
+    ]
+  },
+  {
+    "id": "INT14148-01--",
+    "code": "INT14148",
+    "name": "Cơ sở dữ liệu phân tán",
+    "group": "01",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN01-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 1,
+        "end": 2,
+        "teacher": "N.Đ.Hóa",
+        "type": "LT",
+        "dateStart": "2027-01-14",
+        "dateEnd": "2027-01-28",
+        "raw": "Thứ 5, tiết 1 → 2, GV N.Đ.Hóa, 14/01/27 đến 28/01/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 3,
+        "end": 3,
+        "teacher": "N.Đ.Hóa",
+        "type": "LT",
+        "dateStart": "2027-01-14",
+        "dateEnd": "2027-01-28",
+        "raw": "Thứ 5, tiết 3 → 3, GV N.Đ.Hóa, 14/01/27 đến 28/01/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 1,
+        "end": 2,
+        "teacher": "N.Đ.Hóa",
+        "type": "LT",
+        "dateStart": "2027-02-25",
+        "dateEnd": "2027-05-20",
+        "raw": "Thứ 5, tiết 1 → 2, GV N.Đ.Hóa, 25/02/27 đến 20/05/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 3,
+        "end": 3,
+        "teacher": "N.Đ.Hóa",
+        "type": "LT",
+        "dateStart": "2027-02-25",
+        "dateEnd": "2027-02-25",
+        "raw": "Thứ 5, tiết 3 → 3, GV N.Đ.Hóa, 25/02/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 13,
+        "end": 14,
+        "teacher": "N.Đ.Hóa",
+        "type": "LT",
+        "dateStart": "2027-03-18",
+        "dateEnd": "2027-03-25",
+        "raw": "Thứ 5, tiết 13 → 14, GV N.Đ.Hóa, 18/03/27 đến 25/03/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 3,
+        "end": 3,
+        "teacher": "N.Đ.Hóa",
+        "type": "LT",
+        "dateStart": "2027-04-29",
+        "dateEnd": "2027-05-20",
+        "raw": "Thứ 5, tiết 3 → 3, GV N.Đ.Hóa, 29/04/27 đến 20/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT14148-03--",
+    "code": "INT14148",
+    "name": "Cơ sở dữ liệu phân tán",
+    "group": "03",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN01-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 7,
+        "end": 7,
+        "teacher": "N.T.T.Thủy",
+        "type": "LT",
+        "dateStart": "2027-01-14",
+        "dateEnd": "2027-01-28",
+        "raw": "Thứ 5, tiết 7 → 7, GV N.T.T.Thủy, 14/01/27 đến 28/01/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 8,
+        "end": 9,
+        "teacher": "N.T.T.Thủy",
+        "type": "LT",
+        "dateStart": "2027-01-14",
+        "dateEnd": "2027-01-28",
+        "raw": "Thứ 5, tiết 8 → 9, GV N.T.T.Thủy, 14/01/27 đến 28/01/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 7,
+        "end": 7,
+        "teacher": "N.T.T.Thủy",
+        "type": "LT",
+        "dateStart": "2027-02-25",
+        "dateEnd": "2027-05-06",
+        "raw": "Thứ 5, tiết 7 → 7, GV N.T.T.Thủy, 25/02/27 đến 06/05/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 8,
+        "end": 9,
+        "teacher": "N.T.T.Thủy",
+        "type": "LT",
+        "dateStart": "2027-02-25",
+        "dateEnd": "2027-05-13",
+        "raw": "Thứ 5, tiết 8 → 9, GV N.T.T.Thủy, 25/02/27 đến 13/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT14148-04--",
+    "code": "INT14148",
+    "name": "Cơ sở dữ liệu phân tán",
+    "group": "04",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN03-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 10,
+        "end": 11,
+        "teacher": "N.T.T.Thủy",
+        "type": "LT",
+        "dateStart": "2027-01-14",
+        "dateEnd": "2027-01-28",
+        "raw": "Thứ 5, tiết 10 → 11, GV N.T.T.Thủy, 14/01/27 đến 28/01/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 12,
+        "end": 12,
+        "teacher": "N.T.T.Thủy",
+        "type": "LT",
+        "dateStart": "2027-01-14",
+        "dateEnd": "2027-01-28",
+        "raw": "Thứ 5, tiết 12 → 12, GV N.T.T.Thủy, 14/01/27 đến 28/01/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 10,
+        "end": 11,
+        "teacher": "N.T.T.Thủy",
+        "type": "LT",
+        "dateStart": "2027-02-25",
+        "dateEnd": "2027-05-13",
+        "raw": "Thứ 5, tiết 10 → 11, GV N.T.T.Thủy, 25/02/27 đến 13/05/27"
+      },
+      {
+        "day": 3,
+        "dayLabel": "Thứ 5",
+        "start": 12,
+        "end": 12,
+        "teacher": "N.T.T.Thủy",
+        "type": "LT",
+        "dateStart": "2027-02-25",
+        "dateEnd": "2027-05-06",
+        "raw": "Thứ 5, tiết 12 → 12, GV N.T.T.Thủy, 25/02/27 đến 06/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT14148-05--",
+    "code": "INT14148",
+    "name": "Cơ sở dữ liệu phân tán",
+    "group": "05",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN03-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 1,
+        "end": 2,
+        "teacher": "N.Đ.Hóa",
+        "type": "LT",
+        "dateStart": "2027-01-13",
+        "dateEnd": "2027-01-27",
+        "raw": "Thứ 4, tiết 1 → 2, GV N.Đ.Hóa, 13/01/27 đến 27/01/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 3,
+        "end": 3,
+        "teacher": "N.Đ.Hóa",
+        "type": "LT",
+        "dateStart": "2027-01-13",
+        "dateEnd": "2027-01-27",
+        "raw": "Thứ 4, tiết 3 → 3, GV N.Đ.Hóa, 13/01/27 đến 27/01/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 1,
+        "end": 2,
+        "teacher": "N.Đ.Hóa",
+        "type": "LT",
+        "dateStart": "2027-02-24",
+        "dateEnd": "2027-05-19",
+        "raw": "Thứ 4, tiết 1 → 2, GV N.Đ.Hóa, 24/02/27 đến 19/05/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 3,
+        "end": 3,
+        "teacher": "N.Đ.Hóa",
+        "type": "LT",
+        "dateStart": "2027-02-24",
+        "dateEnd": "2027-02-24",
+        "raw": "Thứ 4, tiết 3 → 3, GV N.Đ.Hóa, 24/02/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 13,
+        "end": 14,
+        "teacher": "N.Đ.Hóa",
+        "type": "LT",
+        "dateStart": "2027-03-17",
+        "dateEnd": "2027-03-24",
+        "raw": "Thứ 4, tiết 13 → 14, GV N.Đ.Hóa, 17/03/27 đến 24/03/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 3,
+        "end": 3,
+        "teacher": "N.Đ.Hóa",
+        "type": "LT",
+        "dateStart": "2027-04-28",
+        "dateEnd": "2027-05-19",
+        "raw": "Thứ 4, tiết 3 → 3, GV N.Đ.Hóa, 28/04/27 đến 19/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT14148-06--",
+    "code": "INT14148",
+    "name": "Cơ sở dữ liệu phân tán",
+    "group": "06",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN03-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 4,
+        "end": 5,
+        "teacher": "N.Đ.Hóa",
+        "type": "LT",
+        "dateStart": "2027-01-13",
+        "dateEnd": "2027-01-27",
+        "raw": "Thứ 4, tiết 4 → 5, GV N.Đ.Hóa, 13/01/27 đến 27/01/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 4,
+        "end": 5,
+        "teacher": "N.Đ.Hóa",
+        "type": "LT",
+        "dateStart": "2027-02-24",
+        "dateEnd": "2027-05-19",
+        "raw": "Thứ 4, tiết 4 → 5, GV N.Đ.Hóa, 24/02/27 đến 19/05/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 3,
+        "end": 3,
+        "teacher": "N.Đ.Hóa",
+        "type": "LT",
+        "dateStart": "2027-03-03",
+        "dateEnd": "2027-04-21",
+        "raw": "Thứ 4, tiết 3 → 3, GV N.Đ.Hóa, 03/03/27 đến 21/04/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 13,
+        "end": 14,
+        "teacher": "N.Đ.Hóa",
+        "type": "LT",
+        "dateStart": "2027-03-31",
+        "dateEnd": "2027-04-07",
+        "raw": "Thứ 4, tiết 13 → 14, GV N.Đ.Hóa, 31/03/27 đến 07/04/27"
+      }
+    ]
+  },
+  {
+    "id": "INT14148-07--",
+    "code": "INT14148",
+    "name": "Cơ sở dữ liệu phân tán",
+    "group": "07",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN01-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 7,
+        "end": 7,
+        "teacher": "P.T.Hà",
+        "type": "LT",
+        "dateStart": "2027-01-13",
+        "dateEnd": "2027-01-27",
+        "raw": "Thứ 4, tiết 7 → 7, GV P.T.Hà, 13/01/27 đến 27/01/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 8,
+        "end": 9,
+        "teacher": "P.T.Hà",
+        "type": "LT",
+        "dateStart": "2027-01-13",
+        "dateEnd": "2027-01-27",
+        "raw": "Thứ 4, tiết 8 → 9, GV P.T.Hà, 13/01/27 đến 27/01/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 7,
+        "end": 7,
+        "teacher": "P.T.Hà",
+        "type": "LT",
+        "dateStart": "2027-02-24",
+        "dateEnd": "2027-05-05",
+        "raw": "Thứ 4, tiết 7 → 7, GV P.T.Hà, 24/02/27 đến 05/05/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 8,
+        "end": 9,
+        "teacher": "P.T.Hà",
+        "type": "LT",
+        "dateStart": "2027-02-24",
+        "dateEnd": "2027-05-12",
+        "raw": "Thứ 4, tiết 8 → 9, GV P.T.Hà, 24/02/27 đến 12/05/27"
+      }
+    ]
+  },
+  {
+    "id": "INT14148-08--",
+    "code": "INT14148",
+    "name": "Cơ sở dữ liệu phân tán",
+    "group": "08",
+    "team": "-",
+    "credits": 3,
+    "class": "D24CQCN03-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 10,
+        "end": 11,
+        "teacher": "N.Đ.Hóa",
+        "type": "LT",
+        "dateStart": "2027-01-13",
+        "dateEnd": "2027-01-27",
+        "raw": "Thứ 4, tiết 10 → 11, GV N.Đ.Hóa, 13/01/27 đến 27/01/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 12,
+        "end": 12,
+        "teacher": "N.Đ.Hóa",
+        "type": "LT",
+        "dateStart": "2027-01-13",
+        "dateEnd": "2027-01-27",
+        "raw": "Thứ 4, tiết 12 → 12, GV N.Đ.Hóa, 13/01/27 đến 27/01/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 10,
+        "end": 11,
+        "teacher": "N.Đ.Hóa",
+        "type": "LT",
+        "dateStart": "2027-02-24",
+        "dateEnd": "2027-05-12",
+        "raw": "Thứ 4, tiết 10 → 11, GV N.Đ.Hóa, 24/02/27 đến 12/05/27"
+      },
+      {
+        "day": 2,
+        "dayLabel": "Thứ 4",
+        "start": 12,
+        "end": 12,
+        "teacher": "N.Đ.Hóa",
+        "type": "LT",
+        "dateStart": "2027-02-24",
+        "dateEnd": "2027-05-05",
+        "raw": "Thứ 4, tiết 12 → 12, GV N.Đ.Hóa, 24/02/27 đến 05/05/27"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đăng ký môn học — QLĐT</title>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --panel: #1a2332;
+      --border: #2d3a4f;
+      --text: #e7ecf3;
+      --muted: #8b9cb3;
+      --accent: #3b82f6;
+      --accent-dim: #1e3a5f;
+      --ok: #22c55e;
+      --warn: #f59e0b;
+      --danger: #ef4444;
+      --grid-bg: #121a24;
+      --lunch: #d97706;
+      --lunch-bg: #2a2010;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      padding: 12px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    header h1 { font-size: 1.1rem; font-weight: 600; }
+    header .stats { color: var(--muted); font-size: 0.85rem; }
+    header .stats strong { color: var(--text); }
+    .conflict-badge {
+      background: var(--danger);
+      color: #fff;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      display: none;
+    }
+    .conflict-badge.show { display: inline-block; }
+    .btn-clear {
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+    .header-actions {
+      margin-left: auto;
+      display: flex;
+      gap: 8px;
+    }
+    .btn-clear:hover:not(:disabled) {
+      border-color: var(--danger);
+      color: var(--danger);
+    }
+    .btn-clear:disabled { opacity: 0.35; cursor: not-allowed; }
+    .btn-export:hover:not(:disabled) {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .btn-upload:hover { border-color: var(--ok); color: var(--ok); }
+    .upload-status {
+      font-size: 0.78rem;
+      color: var(--ok);
+      max-width: 220px;
+    }
+    .upload-status.err { color: var(--danger); }
+    #file-data { display: none; }
+    main {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      min-height: 0;
+    }
+    @media (max-width: 900px) {
+      main { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+    }
+    .sidebar {
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      background: var(--panel);
+    }
+    .filters {
+      padding: 12px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .filters input, .filters select {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.9rem;
+    }
+    .filter-row { display: flex; gap: 8px; }
+    .filter-row select { flex: 1; }
+    .course-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 8px;
+    }
+    .course-item {
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 6px;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .course-item:hover { border-color: var(--accent); }
+    .course-item.selected {
+      border-color: var(--accent);
+      background: var(--accent-dim);
+    }
+    .course-item.conflict { border-color: var(--danger); }
+    .course-item.full { opacity: 0.55; }
+    .course-item.disabled {
+      opacity: 0.38;
+      cursor: not-allowed;
+    }
+    .course-item.disabled:hover { border-color: var(--border); }
+    .course-item .disable-reason {
+      font-size: 0.72rem;
+      color: var(--danger);
+      margin-top: 5px;
+    }
+    .course-item .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .course-item .code { font-weight: 600; font-size: 0.85rem; color: var(--accent); }
+    .course-item .group { color: var(--muted); font-size: 0.8rem; }
+    .course-item .name { font-size: 0.82rem; margin-top: 4px; line-height: 1.3; }
+    .course-item .meta {
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 6px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .remaining-ok { color: var(--ok); }
+    .remaining-warn { color: var(--warn); }
+    .remaining-full { color: var(--danger); }
+    .content {
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      overflow: hidden;
+    }
+    .tabs {
+      display: flex;
+      border-bottom: 1px solid var(--border);
+      padding: 0 12px;
+      gap: 4px;
+    }
+    .tab {
+      padding: 10px 16px;
+      border: none;
+      background: none;
+      color: var(--muted);
+      cursor: pointer;
+      font-size: 0.9rem;
+      border-bottom: 2px solid transparent;
+      margin-bottom: -1px;
+    }
+    .tab.active { color: var(--text); border-bottom-color: var(--accent); }
+    .panel { flex: 1; overflow: auto; padding: 12px; display: none; }
+    .panel.active { display: block; }
+    .grid-wrap { overflow: auto; }
+    .weeks-container { display: flex; flex-direction: column; gap: 16px; }
+    .week-block {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--grid-bg);
+    }
+    .week-title {
+      padding: 8px 12px;
+      background: var(--panel);
+      font-size: 0.82rem;
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      left: 0;
+    }
+    table.timetable {
+      border-collapse: collapse;
+      font-size: 0.68rem;
+      width: 100%;
+    }
+    table.timetable th, table.timetable td {
+      border: 1px solid var(--border);
+      padding: 0;
+      text-align: center;
+      vertical-align: middle;
+    }
+    table.timetable th {
+      background: var(--panel);
+      padding: 5px 3px;
+      font-weight: 500;
+    }
+    table.timetable th .day-date {
+      display: block;
+      font-size: 0.6rem;
+      color: var(--muted);
+      font-weight: 400;
+    }
+    table.timetable td.period-label {
+      background: var(--panel);
+      width: 52px;
+      font-weight: 500;
+      font-size: 0.62rem;
+      line-height: 1.2;
+      padding: 2px;
+    }
+    table.timetable td.slot {
+      height: 36px;
+      min-width: 88px;
+      background: var(--grid-bg);
+      vertical-align: top;
+    }
+    table.timetable td.slot.out-of-term {
+      background: #0a0e14;
+      opacity: 0.35;
+    }
+    table.timetable td.period-label.lunch {
+      background: var(--lunch-bg);
+      color: var(--lunch);
+    }
+    table.timetable td.slot.lunch {
+      background: var(--lunch-bg);
+    }
+    table.timetable td.slot.lunch.out-of-term {
+      background: #1a1408;
+      opacity: 0.45;
+    }
+    table.timetable td.slot .block {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2px 3px;
+      font-size: 0.62rem;
+      line-height: 1.15;
+      border-radius: 3px;
+      gap: 1px;
+    }
+    table.timetable td.slot .block .code { font-weight: 600; }
+    table.timetable td.slot .block .teacher {
+      font-size: 0.58rem;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 100%;
+    }
+    table.timetable td.slot .block .type-th {
+      font-size: 0.55rem;
+      opacity: 0.8;
+    }
+    table.timetable td.slot.conflict .block {
+      outline: 2px solid var(--danger);
+      outline-offset: -2px;
+    }
+    .selected-panel h3 {
+      font-size: 0.9rem;
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+    .selected-list { display: flex; flex-direction: column; gap: 6px; }
+    .selected-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 12px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.85rem;
+    }
+    .selected-row button {
+      background: none;
+      border: none;
+      color: var(--danger);
+      cursor: pointer;
+      font-size: 1rem;
+      padding: 0 4px;
+    }
+    .conflict-list {
+      margin-top: 16px;
+      padding: 12px;
+      background: rgba(239, 68, 68, 0.1);
+      border: 1px solid var(--danger);
+      border-radius: 8px;
+      font-size: 0.82rem;
+      display: none;
+    }
+    .conflict-list.show { display: block; }
+    .conflict-list li { margin: 6px 0 6px 18px; }
+    .empty { color: var(--muted); text-align: center; padding: 40px; font-size: 0.9rem; }
+    .legend {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+    .legend span { display: flex; align-items: center; gap: 4px; }
+    .legend .swatch { width: 12px; height: 12px; border-radius: 2px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Đăng ký môn học</h1>
+    <span class="stats">Đã chọn: <strong id="sel-count">0</strong> nhóm · <strong id="sel-credits">0</strong> TC</span>
+    <span class="conflict-badge" id="conflict-badge">Có trùng lịch!</span>
+    <div class="header-actions">
+      <span class="upload-status" id="upload-status"></span>
+      <input type="file" id="file-data" accept=".txt,text/plain">
+      <button type="button" class="btn-clear btn-upload" id="btn-upload">Cập nhật data.txt</button>
+      <button type="button" class="btn-clear btn-export" id="btn-export" disabled>Export TXT</button>
+      <button type="button" class="btn-clear" id="btn-clear" disabled>Xóa lịch đã chọn</button>
+    </div>
+  </header>
+  <main>
+    <aside class="sidebar">
+      <div class="filters">
+        <input type="search" id="search" placeholder="Tìm mã môn, tên môn...">
+        <div class="filter-row">
+          <select id="filter-code">
+            <option value="">Tất cả môn</option>
+          </select>
+          <select id="filter-teacher">
+            <option value="">Tất cả GV</option>
+          </select>
+        </div>
+        <div class="filter-row">
+          <select id="sort">
+            <option value="code">Sắp xếp: Mã MH</option>
+            <option value="remaining-desc">Còn chỗ (nhiều → ít)</option>
+            <option value="remaining-asc">Còn chỗ (ít → nhiều)</option>
+            <option value="credits">Số tín chỉ</option>
+            <option value="name">Tên môn</option>
+          </select>
+        </div>
+        <label style="font-size:0.82rem;color:var(--muted)">
+          <input type="checkbox" id="only-available"> Chỉ hiện nhóm còn chỗ
+        </label>
+      </div>
+      <div class="course-list" id="course-list"></div>
+    </aside>
+    <section class="content">
+      <div class="tabs">
+        <button class="tab active" data-tab="grid">Thời khóa biểu</button>
+        <button class="tab" data-tab="selected">Môn đã chọn</button>
+      </div>
+      <div class="panel active" id="panel-grid">
+        <div class="legend" id="legend"></div>
+        <div class="grid-wrap">
+          <div class="weeks-container" id="weeks-container"></div>
+        </div>
+      </div>
+      <div class="panel" id="panel-selected">
+        <h3>Danh sách đăng ký</h3>
+        <div class="selected-list" id="selected-list"></div>
+        <ul class="conflict-list" id="conflict-list"></ul>
+      </div>
+    </section>
+  </main>
+  <script>
+    const DAYS = ["Thứ 2", "Thứ 3", "Thứ 4", "Thứ 5", "Thứ 6", "Thứ 7", "CN"];
+    const PERIODS = 16;
+    const PERIOD_START_HOUR = 7;
+    const LUNCH_PERIOD = 6;
+    function periodLabel(period) {
+      const hour = PERIOD_START_HOUR + period - 1;
+      let label = `${period}<br><span style="color:var(--muted);font-weight:400">(${hour}h)</span>`;
+      if (period === LUNCH_PERIOD) {
+        label += `<br><span style="color:var(--lunch);font-size:0.55rem">nghỉ trưa</span>`;
+      }
+      return label;
+    }
+    const COLORS = [
+      "#3b82f6", "#22c55e", "#f59e0b", "#a855f7", "#ec4899",
+      "#14b8a6", "#f97316", "#6366f1", "#84cc16", "#06b6d4",
+    ];
+
+    let courses = [];
+    let selected = new Set();
+    let termStartISO = "";
+    let termEndISO = "";
+    let WEEKS = [];
+    const colorMap = new Map();
+    const STORAGE_KEY = "qldt-selected";
+
+    function saveSelected() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify([...selected]));
+    }
+    function loadSelected() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const ids = new Set(JSON.parse(raw));
+        const valid = new Set(courses.map(c => c.id));
+        selected = new Set([...ids].filter(id => valid.has(id)));
+      } catch (_) { /* ponytail: ignore corrupt storage */ }
+    }
+
+    function showUploadStatus(msg, isErr) {
+      const el = document.getElementById("upload-status");
+      el.textContent = msg;
+      el.classList.toggle("err", !!isErr);
+      if (msg) setTimeout(() => { if (el.textContent === msg) el.textContent = ""; }, 5000);
+    }
+
+    const TXT_COURSE_RE = /^[A-Z]+\d+\t/;
+    // Hỗ trợ cả 2 định dạng: "Thứ 7,tiết 1->2,GV X,..." (cũ) và "Thứ 2, tiết 13 → 16, GV X, ..." (mới)
+    const TXT_SLOT_RE = /^(Thứ \d|Chủ nhật|CN)\s*,\s*tiết\s*(\d+)\s*(?:->|→|-)\s*(\d+)\s*,\s*(?:GV\s+([^,]+?)\s*,\s*)?(.+)$/;
+
+    function parseDateVN(s) {
+      const m = s.trim().match(/^(\d{2})\/(\d{2})\/(\d{2})/);
+      if (!m) return null;
+      return `20${m[3]}-${m[2]}-${m[1]}`;
+    }
+    function parseSlotLine(line) {
+      const m = line.trim().match(TXT_SLOT_RE);
+      if (!m) return null;
+      const [, dayLabel, start, end, teacher, rest0] = m;
+      const day = { "Thứ 2": 0, "Thứ 3": 1, "Thứ 4": 2, "Thứ 5": 3, "Thứ 6": 4, "Thứ 7": 5, "Chủ nhật": 6, "CN": 6 }[dayLabel];
+      if (day === undefined) return null;
+      let rest = rest0.trim();
+      const type = rest.includes("(TH)") ? "TH" : "LT";
+      rest = rest.replace(/\s*\(TH\)/, "").trim();
+      let dateStart, dateEnd;
+      if (/\s+đến\s+/.test(rest)) {
+        const [a, b] = rest.split(/\s+đến\s+/, 2);
+        dateStart = parseDateVN(a);
+        dateEnd = parseDateVN(b);
+      } else {
+        dateStart = dateEnd = parseDateVN(rest);
+      }
+      return { day, dayLabel, start: +start, end: +end, teacher: teacher || "", type, dateStart, dateEnd, raw: line.trim() };
+    }
+    function makeCourse(parts, scheduleLines) {
+      const code = parts[0], group = parts[2], team = parts[3] || "";
+      const remaining = parts[7] ?? "0";
+      const id = team ? `${code}-${group}-${team}` : `${code}-${group}`;
+      const slots = scheduleLines.map(parseSlotLine).filter(Boolean);
+      return {
+        id, code, name: parts[1], group, team,
+        credits: +(parts[4] || 0),
+        class: parts[5] || "",
+        capacity: +(parts[6] || 0),
+        remaining: remaining === "" ? 0 : +remaining,
+        slots,
+      };
+    }
+    function parseTxtContent(text) {
+      const courses = [];
+      let parts = null;
+      let scheduleLines = [];
+      const failed = [];
+      const flush = () => {
+        if (parts) courses.push(makeCourse(parts, scheduleLines));
+        parts = null;
+        scheduleLines = [];
+      };
+      for (const raw of text.split(/\r?\n/)) {
+        if (!raw.trim()) { flush(); continue; }
+        if (raw.startsWith("Mã MH")) continue;
+        if (TXT_COURSE_RE.test(raw)) {
+          flush();
+          const row = raw.split("\t");
+          parts = [...row, "", "", "", "", "", "", "", ""].slice(0, 9);
+          scheduleLines = parts[8] ? [parts[8]] : [];
+        } else if (raw.startsWith("Thứ")) {
+          scheduleLines.push(raw);
+        } else if (parts) {
+          scheduleLines.push(raw);
+        } else {
+          failed.push(raw);
+        }
+      }
+      flush();
+      return { courses, failed };
+    }
+
+    function applyCoursesData(data) {
+      courses = data;
+      colorMap.clear();
+      initTermFromCourses();
+      loadSelected();
+      const sel = document.getElementById("filter-code");
+      sel.innerHTML = '<option value="">Tất cả môn</option>';
+      const byCode = new Map();
+      courses.forEach(c => { if (!byCode.has(c.code)) byCode.set(c.code, c.name); });
+      [...byCode.keys()].sort().forEach(code => {
+        const o = document.createElement("option");
+        o.value = code;
+        o.textContent = `${code} - ${byCode.get(code)}`;
+        sel.appendChild(o);
+      });
+      populateTeacherFilter();
+      update();
+    }
+
+    async function uploadDataTxt(text) {
+      const { courses: parsed, failed } = parseTxtContent(text);
+      if (!parsed.length) {
+        showUploadStatus("File không hợp lệ", true);
+        return;
+      }
+      try {
+        const res = await fetch("/api/update-data", {
+          method: "POST",
+          headers: { "Content-Type": "text/plain; charset=utf-8" },
+          body: text,
+        });
+        if (res.ok) {
+          const info = await res.json();
+          applyCoursesData(await (await fetch("courses.json")).json());
+          const warn = info.failed ? ` (${info.failed} dòng lỗi)` : "";
+          showUploadStatus(`Đã lưu data.txt — ${info.count} nhóm${warn}`);
+          return;
+        }
+        if (res.status === 404) throw new TypeError("no api");
+        const info = await res.json().catch(() => ({}));
+        showUploadStatus(info.error || "Upload thất bại", true);
+      } catch (_) {
+        applyCoursesData(parsed);
+        showUploadStatus(
+          `Đã load ${parsed.length} nhóm${failed.length ? `, ${failed.length} dòng lỗi` : ""} (chưa lưu — dùng python3 serve.py)`
+        );
+      }
+    }
+
+    function periodsOverlap(a, b) {
+      return a.start <= b.end && b.start <= a.end;
+    }
+    function datesOverlap(a, b) {
+      if (!a.dateStart || !b.dateStart) return true;
+      const as = a.dateStart, ae = a.dateEnd || a.dateStart;
+      const bs = b.dateStart, be = b.dateEnd || b.dateStart;
+      return as <= be && bs <= ae;
+    }
+    function slotsConflict(s1, s2) {
+      return s1.day === s2.day && periodsOverlap(s1, s2) && datesOverlap(s1, s2);
+    }
+    function pad(n) { return String(n).padStart(2, "0"); }
+    function toISO(d) {
+      return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+    }
+    function fmtDate(d) { return `${pad(d.getDate())}/${pad(d.getMonth() + 1)}`; }
+    function parseISO(s) {
+      const [y, m, d] = s.split("-").map(Number);
+      return new Date(y, m - 1, d);
+    }
+    function slotJsDay(slot) { return (slot.day + 1) % 7; } // Thứ 2=Mon … Thứ 7=Sat, CN=Sun
+    function occursOn(slot, date) {
+      const iso = toISO(date);
+      const ds = slot.dateStart;
+      const de = slot.dateEnd || ds;
+      if (!ds || iso < ds || iso > de) return false;
+      if (date.getDay() !== slotJsDay(slot)) return false;
+      if (slot.type === "TH" && ds === de) return iso === ds;
+      return true;
+    }
+    function fmtTermISO(iso) {
+      const [y, m, d] = iso.split("-");
+      return `${d}/${m}/${y.slice(2)}`;
+    }
+    function detectTermRange() {
+      let min = "", max = "";
+      for (const c of courses) {
+        for (const s of c.slots) {
+          const start = s.dateStart;
+          const end = s.dateEnd || s.dateStart;
+          if (start && (!min || start < min)) min = start;
+          if (end && (!max || end > max)) max = end;
+        }
+      }
+      return { start: min, end: max };
+    }
+    function initTermFromCourses() {
+      const { start, end } = detectTermRange();
+      termStartISO = start;
+      termEndISO = end;
+      WEEKS = start && end ? getWeeks() : [];
+    }
+    function getWeeks() {
+      const weeks = [];
+      const termStart = parseISO(termStartISO);
+      const termEnd = parseISO(termEndISO);
+      let d = new Date(termStart);
+      const dow = d.getDay();
+      d.setDate(d.getDate() + (dow === 0 ? -6 : 1 - dow));
+      while (d <= termEnd) {
+        const dates = [];
+        for (let i = 0; i < 7; i++) {
+          const dt = new Date(d);
+          dt.setDate(d.getDate() + i);
+          dates.push(dt);
+        }
+        weeks.push({ monday: new Date(d), dates });
+        d.setDate(d.getDate() + 7);
+      }
+      return weeks;
+    }
+    function teachersOf(course) {
+      return [...new Set(course.slots.map(s => s.teacher).filter(Boolean))].join(", ");
+    }
+    function hasTeacher(course, teacher) {
+      return course.slots.some(s => s.teacher === teacher);
+    }
+    function teachersForCode(code) {
+      const pool = code ? courses.filter(c => c.code === code) : courses;
+      return [...new Set(pool.flatMap(c => c.slots.map(s => s.teacher).filter(Boolean)))]
+        .sort((a, b) => a.localeCompare(b, "vi"));
+    }
+    function populateTeacherFilter() {
+      const codeFilter = document.getElementById("filter-code").value;
+      const tsel = document.getElementById("filter-teacher");
+      const prev = tsel.value;
+      tsel.innerHTML = '<option value="">Tất cả GV</option>';
+      teachersForCode(codeFilter).forEach(t => {
+        const o = document.createElement("option");
+        o.value = t;
+        o.textContent = t;
+        tsel.appendChild(o);
+      });
+      tsel.value = [...tsel.options].some(o => o.value === prev) ? prev : "";
+    }
+    function courseColor(id) {
+      if (!colorMap.has(id)) {
+        colorMap.set(id, COLORS[colorMap.size % COLORS.length]);
+      }
+      return colorMap.get(id);
+    }
+    function getConflicts(selIds) {
+      const ids = [...selIds];
+      const pairs = [];
+      for (let i = 0; i < ids.length; i++) {
+        for (let j = i + 1; j < ids.length; j++) {
+          const ca = courses.find(c => c.id === ids[i]);
+          const cb = courses.find(c => c.id === ids[j]);
+          if (!ca || !cb) continue;
+          for (const sa of ca.slots) {
+            for (const sb of cb.slots) {
+              if (slotsConflict(sa, sb)) {
+                pairs.push({ a: ca, b: cb, slotA: sa, slotB: sb });
+              }
+            }
+          }
+        }
+      }
+      return pairs;
+    }
+    function coursesConflict(ca, cb) {
+      if (!ca || !cb || ca.id === cb.id) return false;
+      for (const sa of ca.slots) {
+        for (const sb of cb.slots) {
+          if (slotsConflict(sa, sb)) return true;
+        }
+      }
+      return false;
+    }
+    function getDisableInfo(course) {
+      if (selected.has(course.id)) return null;
+      if (course.remaining <= 0) return { reason: "full" };
+      for (const sid of selected) {
+        const sc = courses.find(x => x.id === sid);
+        if (!sc) continue;
+        if (sc.code === course.code) {
+          return { reason: "same-course", with: sc };
+        }
+        if (coursesConflict(course, sc)) {
+          return { reason: "conflict", with: sc };
+        }
+      }
+      return null;
+    }
+    function disableLabel(info) {
+      if (!info) return "";
+      if (info.reason === "full") return "Hết chỗ";
+      if (info.reason === "same-course") {
+        return `Đã chọn nhóm ${info.with.group}${info.with.team ? " · Tổ " + info.with.team : ""}`;
+      }
+      return `Trùng lịch với ${info.with.code} nhóm ${info.with.group}`;
+    }
+    function remainingClass(n) {
+      if (n <= 0) return "remaining-full";
+      if (n <= 5) return "remaining-warn";
+      return "remaining-ok";
+    }
+
+    function renderCourseList() {
+      const q = document.getElementById("search").value.toLowerCase();
+      const codeFilter = document.getElementById("filter-code").value;
+      const teacherFilter = document.getElementById("filter-teacher").value;
+      const sort = document.getElementById("sort").value;
+      const onlyAvail = document.getElementById("only-available").checked;
+      const conflicts = getConflicts(selected);
+      const conflictIds = new Set();
+      conflicts.forEach(p => { conflictIds.add(p.a.id); conflictIds.add(p.b.id); });
+
+      let list = courses.filter(c => {
+        if (codeFilter && c.code !== codeFilter) return false;
+        if (teacherFilter && !hasTeacher(c, teacherFilter)) return false;
+        if (onlyAvail && c.remaining <= 0) return false;
+        if (q) {
+          const hay = `${c.code} ${c.name} ${c.group} ${teachersOf(c)}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      list.sort((a, b) => {
+        switch (sort) {
+          case "remaining-desc": return b.remaining - a.remaining;
+          case "remaining-asc": return a.remaining - b.remaining;
+          case "credits": return b.credits - a.credits || a.code.localeCompare(b.code);
+          case "name": return a.name.localeCompare(b.name, "vi");
+          default: return a.code.localeCompare(b.code) || a.group.localeCompare(b.group);
+        }
+      });
+
+      const el = document.getElementById("course-list");
+      if (!list.length) {
+        el.innerHTML = '<div class="empty">Không có nhóm nào phù hợp</div>';
+        return;
+      }
+      el.innerHTML = list.map(c => {
+        const sel = selected.has(c.id);
+        const conf = sel && conflictIds.has(c.id);
+        const disable = getDisableInfo(c);
+        const classes = ["course-item"];
+        if (sel) classes.push("selected");
+        if (conf) classes.push("conflict");
+        if (disable) classes.push("disabled");
+        else if (c.remaining <= 0) classes.push("full");
+        return `<div class="${classes.join(" ")}" data-id="${c.id}">
+          <div class="top"><span class="code">${c.code}</span><span class="group">Nhóm ${c.group}${c.team ? " · Tổ " + c.team : ""}</span></div>
+          <div class="name">${c.name}</div>
+          <div class="meta">
+            <span>${c.credits} TC</span>
+            <span class="${remainingClass(c.remaining)}">Còn ${c.remaining}/${c.capacity}</span>
+            <span>${c.slots.length} buổi</span>
+            ${teachersOf(c) ? `<span>GV: ${teachersOf(c)}</span>` : ""}
+          </div>
+          ${disable ? `<div class="disable-reason">${disableLabel(disable)}</div>` : ""}
+        </div>`;
+      }).join("");
+
+      el.querySelectorAll(".course-item").forEach(item => {
+        item.addEventListener("click", () => toggleSelect(item.dataset.id));
+      });
+    }
+
+    function toggleSelect(id) {
+      const c = courses.find(x => x.id === id);
+      if (!c) return;
+      if (selected.has(id)) {
+        selected.delete(id);
+      } else {
+        if (getDisableInfo(c)) return;
+        for (const sid of [...selected]) {
+          const sc = courses.find(x => x.id === sid);
+          if (sc && sc.code === c.code) selected.delete(sid);
+        }
+        selected.add(id);
+      }
+      update();
+    }
+
+    function clearSelected() {
+      if (!selected.size) return;
+      selected.clear();
+      colorMap.clear();
+      update();
+    }
+
+    function exportSchedule() {
+      if (!selected.size) return;
+      const items = [...selected]
+        .map(id => courses.find(c => c.id === id))
+        .filter(Boolean)
+        .sort((a, b) => a.code.localeCompare(b.code) || a.group.localeCompare(b.group));
+      const lines = [
+        "Mã MH\tTên môn học\tNhóm\tTổ\tGiáo viên",
+        ...items.map(c =>
+          [c.code, c.name, c.group, c.team || "", teachersOf(c)].join("\t")
+        ),
+      ];
+      const now = new Date();
+      const blob = new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `lich-dang-ky_${now.getFullYear()}${pad(now.getMonth() + 1)}${pad(now.getDate())}.txt`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+    }
+
+    function buildGrid() {
+      const container = document.getElementById("weeks-container");
+      if (!selected.size) {
+        const range = termStartISO && termEndISO
+          ? ` (${fmtTermISO(termStartISO)} – ${fmtTermISO(termEndISO)})`
+          : "";
+        container.innerHTML = `<div class="empty">Chọn môn để xem lịch theo tuần${range}</div>`;
+        return;
+      }
+
+      const termStart = parseISO(termStartISO);
+      const termEnd = parseISO(termEndISO);
+      const selectedCourses = [...selected].map(id => courses.find(c => c.id === id)).filter(Boolean);
+
+      let html = "";
+      for (const week of WEEKS) {
+        const wStart = week.dates[0];
+        const wEnd = week.dates[week.dates.length - 1];
+        html += `<div class="week-block"><div class="week-title">Tuần ${fmtDate(wStart)} – ${fmtDate(wEnd)}/${wEnd.getFullYear()}</div>`;
+        html += "<table class='timetable'><thead><tr><th>Tiết</th>";
+        week.dates.forEach((dt, i) => {
+          html += `<th>${DAYS[i]}<span class="day-date">${fmtDate(dt)}</span></th>`;
+        });
+        html += "</tr></thead><tbody>";
+
+        for (let period = 1; period <= PERIODS; period++) {
+          const lunch = period === LUNCH_PERIOD;
+          html += `<tr><td class="period-label${lunch ? " lunch" : ""}">${periodLabel(period)}</td>`;
+          week.dates.forEach((date, dayIdx) => {
+            const iso = toISO(date);
+            const inTerm = date >= termStart && date <= termEnd;
+            const slotCls = `slot${lunch ? " lunch" : ""}`;
+            if (!inTerm) {
+              html += `<td class="${slotCls} out-of-term"></td>`;
+              return;
+            }
+            const cells = [];
+            for (const c of selectedCourses) {
+              for (const s of c.slots) {
+                if (period >= s.start && period <= s.end && occursOn(s, date)) {
+                  cells.push({ course: c, slot: s, id: c.id });
+                }
+              }
+            }
+            if (!cells.length) {
+              html += `<td class="${slotCls}"></td>`;
+              return;
+            }
+            const conf = cells.length > 1;
+            const block = cells.map(cell => {
+              const col = courseColor(cell.id);
+              const gv = cell.slot.teacher ? `<span class="teacher">${cell.slot.teacher}</span>` : "";
+              const th = cell.slot.type === "TH" ? '<span class="type-th">TH</span>' : "";
+              const title = `${cell.course.name} nhóm ${cell.course.group}`;
+              return `<div class="block" style="background:${col}33;color:${col}" title="${title}"><span class="code">${cell.course.code}-${cell.course.group}</span>${gv}${th}</div>`;
+            }).join("");
+            html += `<td class="${slotCls}${conf ? " conflict" : ""}">${block}</td>`;
+          });
+          html += "</tr>";
+        }
+        html += "</tbody></table></div>";
+      }
+      container.innerHTML = html;
+    }
+
+    function renderLegend() {
+      const el = document.getElementById("legend");
+      if (!selected.size) { el.innerHTML = ""; return; }
+      el.innerHTML = [...selected].map(id => {
+        const c = courses.find(x => x.id === id);
+        if (!c) return "";
+        const col = courseColor(id);
+        const gv = teachersOf(c);
+        return `<span><span class="swatch" style="background:${col}"></span>${c.code} nhóm ${c.group}${gv ? " · " + gv : ""}</span>`;
+      }).join("");
+    }
+
+    function renderSelected() {
+      const list = document.getElementById("selected-list");
+      const conflicts = getConflicts(selected);
+      if (!selected.size) {
+        list.innerHTML = '<div class="empty">Chưa chọn môn nào — bấm vào danh sách bên trái</div>';
+      } else {
+        list.innerHTML = [...selected].map(id => {
+          const c = courses.find(x => x.id === id);
+          if (!c) return "";
+          const gv = teachersOf(c);
+          return `<div class="selected-row">
+            <span><strong>${c.code}</strong> nhóm ${c.group}${c.team ? " · Tổ " + c.team : ""} — ${c.name} (${c.credits} TC)${gv ? " · GV: " + gv : ""}</span>
+            <button title="Bỏ chọn" data-id="${id}">×</button>
+          </div>`;
+        }).join("");
+        list.querySelectorAll("button").forEach(btn => {
+          btn.addEventListener("click", e => { e.stopPropagation(); toggleSelect(btn.dataset.id); });
+        });
+      }
+
+      const cl = document.getElementById("conflict-list");
+      if (conflicts.length) {
+        cl.classList.add("show");
+        const seen = new Set();
+        cl.innerHTML = "<strong>Trùng lịch:</strong>" + conflicts.map(p => {
+          const key = [p.a.id, p.b.id].sort().join("|") + p.slotA.day + p.slotA.start;
+          if (seen.has(key)) return "";
+          seen.add(key);
+          const gva = p.slotA.teacher || teachersOf(p.a);
+          const gvb = p.slotB.teacher || teachersOf(p.b);
+          return `<li><strong>${p.a.code}</strong> nhóm ${p.a.group}${gva ? " (GV " + gva + ")" : ""} ↔ <strong>${p.b.code}</strong> nhóm ${p.b.group}${gvb ? " (GV " + gvb + ")" : ""} — ${p.slotA.dayLabel} tiết ${p.slotA.start}→${p.slotA.end}</li>`;
+        }).join("");
+      } else {
+        cl.classList.remove("show");
+        cl.innerHTML = "";
+      }
+    }
+
+    function update() {
+      const conflicts = getConflicts(selected);
+      let credits = 0;
+      const seenCodes = new Set();
+      selected.forEach(id => {
+        const c = courses.find(x => x.id === id);
+        if (c && !seenCodes.has(c.code)) {
+          seenCodes.add(c.code);
+          credits += c.credits;
+        }
+      });
+      document.getElementById("sel-count").textContent = selected.size;
+      document.getElementById("sel-credits").textContent = credits;
+      document.getElementById("conflict-badge").classList.toggle("show", conflicts.length > 0);
+      document.getElementById("btn-clear").disabled = selected.size === 0;
+      document.getElementById("btn-export").disabled = selected.size === 0;
+      saveSelected();
+      renderCourseList();
+      buildGrid();
+      renderLegend();
+      renderSelected();
+    }
+
+    document.querySelectorAll(".tab").forEach(tab => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+        document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+        tab.classList.add("active");
+        document.getElementById("panel-" + tab.dataset.tab).classList.add("active");
+      });
+    });
+
+    document.getElementById("btn-clear").addEventListener("click", clearSelected);
+    document.getElementById("btn-export").addEventListener("click", exportSchedule);
+    document.getElementById("btn-upload").addEventListener("click", () => document.getElementById("file-data").click());
+    document.getElementById("file-data").addEventListener("change", async e => {
+      const file = e.target.files[0];
+      e.target.value = "";
+      if (!file) return;
+      const text = await file.text();
+      await uploadDataTxt(text);
+    });
+
+    ["search", "filter-teacher", "sort", "only-available"].forEach(id => {
+      document.getElementById(id).addEventListener("input", renderCourseList);
+      document.getElementById(id).addEventListener("change", renderCourseList);
+    });
+    document.getElementById("filter-code").addEventListener("change", () => {
+      populateTeacherFilter();
+      renderCourseList();
+    });
+
+    fetch("courses.json")
+      .then(r => r.json())
+      .then(data => applyCoursesData(data))
+      .catch(err => {
+        document.getElementById("course-list").innerHTML =
+          `<div class="empty">Không tải được courses.json.<br>Chạy: python3 convert.py hoặc Cập nhật data.txt</div>`;
+        console.error(err);
+      });
+  </script>
+</body>
+</html>
