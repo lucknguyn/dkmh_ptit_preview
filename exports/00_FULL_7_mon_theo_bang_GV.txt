@@ -1,0 +1,31 @@
+Mã MH	Tên môn học	Nhóm	Tổ	Giáo viên
+INT1434	Lập trình Web	01	01	N.Đ.Quân
+INT1434	Lập trình Web	01	02	N.Đ.Quân
+INT1434	Lập trình Web	07	01	N.Q.Uy
+INT1434	Lập trình Web	08	01	N.Q.Uy
+INT1434	Lập trình Web	07	02	N.Q.Uy
+INT1434	Lập trình Web	08	02	N.Q.Uy
+INT1340	Nhập môn công nghệ phần mềm	07	-	L.H.Dũng
+INT1340	Nhập môn công nghệ phần mềm	08	-	L.H.Dũng
+INT1340	Nhập môn công nghệ phần mềm	05	-	N.Đ.Hiến
+INT1340	Nhập môn công nghệ phần mềm	06	-	N.Đ.Hiến
+INT1303	An toàn và bảo mật hệ thống thông tin	01	01	N.H.Cương
+INT1303	An toàn và bảo mật hệ thống thông tin	02	01	N.H.Cương
+INT1303	An toàn và bảo mật hệ thống thông tin	05	01	Đ.T.Duy
+INT1303	An toàn và bảo mật hệ thống thông tin	06	01	Đ.T.Duy
+INT1303	An toàn và bảo mật hệ thống thông tin	07	01	Đ.T.Duy
+INT1303	An toàn và bảo mật hệ thống thông tin	08	01	Đ.T.Duy
+INT14148	Cơ sở dữ liệu phân tán	07	-	P.T.Hà
+INT14148	Cơ sở dữ liệu phân tán	03	-	N.T.T.Thủy
+INT14148	Cơ sở dữ liệu phân tán	04	-	N.T.T.Thủy
+INT1341	Nhập môn trí tuệ nhân tạo	11	-	N.X.Đức
+INT1341	Nhập môn trí tuệ nhân tạo	06	-	Đ.T.T.Quỳnh
+INT1341	Nhập môn trí tuệ nhân tạo	07	-	Đ.T.T.Quỳnh
+INT1341	Nhập môn trí tuệ nhân tạo	09	-	Đ.T.T.Quỳnh
+INT1341	Nhập môn trí tuệ nhân tạo	08	-	V.H.Thư
+INT1341	Nhập môn trí tuệ nhân tạo	10	-	V.H.Thư
+SKD1111	Kỹ năng đổi mới sáng tạo	16	-	N.T.K.Chi
+SKD1111	Kỹ năng đổi mới sáng tạo	10	-	B.V.Anh
+SKD1111	Kỹ năng đổi mới sáng tạo	11	-	B.V.Anh
+INT13187	Thực tập cơ sở	01	-	
+INT13187	Thực tập cơ sở	02	-	

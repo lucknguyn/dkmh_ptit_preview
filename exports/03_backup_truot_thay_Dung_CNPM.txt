@@ -1,0 +1,8 @@
+Mã MH	Tên môn học	Nhóm	Tổ	Giáo viên
+INT1434	Lập trình Web	01	01	N.Đ.Quân
+INT1340	Nhập môn công nghệ phần mềm	05	-	N.Đ.Hiến
+INT1303	An toàn và bảo mật hệ thống thông tin	02	01	N.H.Cương
+INT14148	Cơ sở dữ liệu phân tán	07	-	P.T.Hà
+INT1341	Nhập môn trí tuệ nhân tạo	11	-	N.X.Đức
+SKD1111	Kỹ năng đổi mới sáng tạo	16	-	N.T.K.Chi
+INT13187	Thực tập cơ sở	01	-	

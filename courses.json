@@ -2984,63 +2984,6 @@
     ]
   },
   {
-    "id": "INT13146-V7--",
-    "code": "INT13146",
-    "name": "Xử lý ảnh",
-    "group": "V7",
-    "team": "-",
-    "credits": 3,
-    "class": "D24CQCN03-B",
-    "capacity": 30,
-    "remaining": 30,
-    "slots": [
-      {
-        "day": 0,
-        "dayLabel": "Thứ 2",
-        "start": 10,
-        "end": 11,
-        "teacher": "N.T.Khánh",
-        "type": "LT",
-        "dateStart": "2027-01-11",
-        "dateEnd": "2027-01-25",
-        "raw": "Thứ 2, tiết 10 → 11, GV N.T.Khánh, 11/01/27 đến 25/01/27"
-      },
-      {
-        "day": 0,
-        "dayLabel": "Thứ 2",
-        "start": 12,
-        "end": 12,
-        "teacher": "N.T.Khánh",
-        "type": "LT",
-        "dateStart": "2027-01-11",
-        "dateEnd": "2027-01-25",
-        "raw": "Thứ 2, tiết 12 → 12, GV N.T.Khánh, 11/01/27 đến 25/01/27"
-      },
-      {
-        "day": 0,
-        "dayLabel": "Thứ 2",
-        "start": 10,
-        "end": 11,
-        "teacher": "N.T.Khánh",
-        "type": "LT",
-        "dateStart": "2027-02-22",
-        "dateEnd": "2027-05-10",
-        "raw": "Thứ 2, tiết 10 → 11, GV N.T.Khánh, 22/02/27 đến 10/05/27"
-      },
-      {
-        "day": 0,
-        "dayLabel": "Thứ 2",
-        "start": 12,
-        "end": 12,
-        "teacher": "N.T.Khánh",
-        "type": "LT",
-        "dateStart": "2027-02-22",
-        "dateEnd": "2027-05-03",
-        "raw": "Thứ 2, tiết 12 → 12, GV N.T.Khánh, 22/02/27 đến 03/05/27"
-      }
-    ]
-  },
-  {
     "id": "INT13187-01--",
     "code": "INT13187",
     "name": "Thực tập cơ sở",
@@ -3475,59 +3418,170 @@
     ]
   },
   {
-    "id": "INT14148-08--",
-    "code": "INT14148",
-    "name": "Cơ sở dữ liệu phân tán",
-    "group": "08",
+    "id": "SKD1111-10--",
+    "code": "SKD1111",
+    "name": "Kỹ năng đổi mới sáng tạo",
+    "group": "10",
     "team": "-",
-    "credits": 3,
-    "class": "D24CQCN03-B",
+    "credits": 1,
+    "class": "D24CQCN11-B",
     "capacity": 8,
     "remaining": 8,
     "slots": [
       {
-        "day": 2,
-        "dayLabel": "Thứ 4",
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 1,
+        "end": 2,
+        "teacher": "B.V.Anh",
+        "type": "LT",
+        "dateStart": "2027-04-12",
+        "dateEnd": "2027-05-10",
+        "raw": "Thứ 2, tiết 1 → 2, GV B.V.Anh, 12/04/27 đến 10/05/27"
+      }
+    ]
+  },
+  {
+    "id": "SKD1111-11--",
+    "code": "SKD1111",
+    "name": "Kỹ năng đổi mới sáng tạo",
+    "group": "11",
+    "team": "-",
+    "credits": 1,
+    "class": "D24CQCN11-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 3,
+        "end": 4,
+        "teacher": "B.V.Anh",
+        "type": "LT",
+        "dateStart": "2027-04-12",
+        "dateEnd": "2027-05-10",
+        "raw": "Thứ 2, tiết 3 → 4, GV B.V.Anh, 12/04/27 đến 10/05/27"
+      }
+    ]
+  },
+  {
+    "id": "SKD1111-12--",
+    "code": "SKD1111",
+    "name": "Kỹ năng đổi mới sáng tạo",
+    "group": "12",
+    "team": "-",
+    "credits": 1,
+    "class": "D24CQCN11-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
+        "start": 8,
+        "end": 9,
+        "teacher": "T.A.Quân",
+        "type": "LT",
+        "dateStart": "2027-04-12",
+        "dateEnd": "2027-05-10",
+        "raw": "Thứ 2, tiết 8 → 9, GV T.A.Quân, 12/04/27 đến 10/05/27"
+      }
+    ]
+  },
+  {
+    "id": "SKD1111-13--",
+    "code": "SKD1111",
+    "name": "Kỹ năng đổi mới sáng tạo",
+    "group": "13",
+    "team": "-",
+    "credits": 1,
+    "class": "D24CQCN11-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 0,
+        "dayLabel": "Thứ 2",
         "start": 10,
         "end": 11,
-        "teacher": "N.Đ.Hóa",
+        "teacher": "T.A.Quân",
         "type": "LT",
-        "dateStart": "2027-01-13",
-        "dateEnd": "2027-01-27",
-        "raw": "Thứ 4, tiết 10 → 11, GV N.Đ.Hóa, 13/01/27 đến 27/01/27"
-      },
+        "dateStart": "2027-04-12",
+        "dateEnd": "2027-05-10",
+        "raw": "Thứ 2, tiết 10 → 11, GV T.A.Quân, 12/04/27 đến 10/05/27"
+      }
+    ]
+  },
+  {
+    "id": "SKD1111-14--",
+    "code": "SKD1111",
+    "name": "Kỹ năng đổi mới sáng tạo",
+    "group": "14",
+    "team": "-",
+    "credits": 1,
+    "class": "D24CQCN11-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
       {
-        "day": 2,
-        "dayLabel": "Thứ 4",
-        "start": 12,
-        "end": 12,
-        "teacher": "N.Đ.Hóa",
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 3,
+        "end": 4,
+        "teacher": "T.A.Quân",
         "type": "LT",
-        "dateStart": "2027-01-13",
-        "dateEnd": "2027-01-27",
-        "raw": "Thứ 4, tiết 12 → 12, GV N.Đ.Hóa, 13/01/27 đến 27/01/27"
-      },
+        "dateStart": "2027-04-16",
+        "dateEnd": "2027-05-14",
+        "raw": "Thứ 6, tiết 3 → 4, GV T.A.Quân, 16/04/27 đến 14/05/27"
+      }
+    ]
+  },
+  {
+    "id": "SKD1111-15--",
+    "code": "SKD1111",
+    "name": "Kỹ năng đổi mới sáng tạo",
+    "group": "15",
+    "team": "-",
+    "credits": 1,
+    "class": "D24CQCN11-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
       {
-        "day": 2,
-        "dayLabel": "Thứ 4",
+        "day": 4,
+        "dayLabel": "Thứ 6",
+        "start": 8,
+        "end": 9,
+        "teacher": "T.A.Quân",
+        "type": "LT",
+        "dateStart": "2027-04-16",
+        "dateEnd": "2027-05-14",
+        "raw": "Thứ 6, tiết 8 → 9, GV T.A.Quân, 16/04/27 đến 14/05/27"
+      }
+    ]
+  },
+  {
+    "id": "SKD1111-16--",
+    "code": "SKD1111",
+    "name": "Kỹ năng đổi mới sáng tạo",
+    "group": "16",
+    "team": "-",
+    "credits": 1,
+    "class": "D24CQCN11-B",
+    "capacity": 8,
+    "remaining": 8,
+    "slots": [
+      {
+        "day": 4,
+        "dayLabel": "Thứ 6",
         "start": 10,
         "end": 11,
-        "teacher": "N.Đ.Hóa",
+        "teacher": "N.T.K.Chi",
         "type": "LT",
-        "dateStart": "2027-02-24",
-        "dateEnd": "2027-05-12",
-        "raw": "Thứ 4, tiết 10 → 11, GV N.Đ.Hóa, 24/02/27 đến 12/05/27"
-      },
-      {
-        "day": 2,
-        "dayLabel": "Thứ 4",
-        "start": 12,
-        "end": 12,
-        "teacher": "N.Đ.Hóa",
-        "type": "LT",
-        "dateStart": "2027-02-24",
-        "dateEnd": "2027-05-05",
-        "raw": "Thứ 4, tiết 12 → 12, GV N.Đ.Hóa, 24/02/27 đến 05/05/27"
+        "dateStart": "2027-04-16",
+        "dateEnd": "2027-05-14",
+        "raw": "Thứ 6, tiết 10 → 11, GV N.T.K.Chi, 16/04/27 đến 14/05/27"
       }
     ]
   }

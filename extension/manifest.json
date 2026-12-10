@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "PTIT DKMH Helper",
+  "version": "1.0.0",
+  "description": "Hỗ trợ lọc, tô sáng và tick nhanh lớp học phần theo giảng viên, nhóm lớp, thời gian trên dkmh.ptit.edu.vn",
+  "permissions": ["storage"],
+  "host_permissions": ["https://dkmh.ptit.edu.vn/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://dkmh.ptit.edu.vn/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

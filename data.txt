@@ -1,32 +1,32 @@
-INT1303	An toàn và bảo mật hệ thống thông tin	01	01	3	D24CQCN03-B	8	8	SECLAB.PTIT.EDU.VN, 502-A2	CS HN, Hà Đông	
-Thứ 2, tiết 13 → 16, GV N.H.Cương, 12/04/27 (TH)
-Thứ 3, tiết 1 → 2, GV N.H.Cương, 12/01/27 đến 26/01/27
-Thứ 3, tiết 3 → 3, GV N.H.Cương, 12/01/27 đến 26/01/27
-Thứ 3, tiết 1 → 2, GV N.H.Cương, 23/02/27 đến 18/05/27
-Thứ 3, tiết 3 → 3, GV N.H.Cương, 23/02/27
-Thứ 3, tiết 3 → 3, GV N.H.Cương, 27/04/27 đến 18/05/27
+INT1303	An toàn và bảo mật hệ thống thông tin	01	01	3	D24CQCN08-B	73	66	SECLAB.PTIT.EDU.VN, 502-A2	CS HN, Hà Đông	
+Thứ 2, tiết 13 → 16, GV B.V.Công, 12/04/27 (TH)
+Thứ 3, tiết 1 → 2, GV B.V.Công, 12/01/27 đến 26/01/27
+Thứ 3, tiết 3 → 3, GV B.V.Công, 12/01/27 đến 26/01/27
+Thứ 3, tiết 1 → 2, GV B.V.Công, 23/02/27 đến 18/05/27
+Thứ 3, tiết 3 → 3, GV B.V.Công, 23/02/27
+Thứ 3, tiết 3 → 3, GV B.V.Công, 27/04/27 đến 18/05/27
 
-INT1303	An toàn và bảo mật hệ thống thông tin	02	01	3	D24CQCN03-B	8	8	SECLAB.PTIT.EDU.VN, 502-A2	CS HN, Hà Đông	
-Thứ 2, tiết 13 → 16, GV N.H.Cương, 19/04/27 (TH)
-Thứ 3, tiết 4 → 5, GV N.H.Cương, 12/01/27 đến 26/01/27
-Thứ 3, tiết 4 → 5, GV N.H.Cương, 23/02/27 đến 18/05/27
-Thứ 3, tiết 3 → 3, GV N.H.Cương, 02/03/27 đến 20/04/27
+INT1303	An toàn và bảo mật hệ thống thông tin	02	01	3	D24CQCN08-B	73	66	SECLAB.PTIT.EDU.VN, 502-A2	CS HN, Hà Đông	
+Thứ 2, tiết 13 → 16, GV B.V.Công, 19/04/27 (TH)
+Thứ 3, tiết 4 → 5, GV B.V.Công, 12/01/27 đến 26/01/27
+Thứ 3, tiết 4 → 5, GV B.V.Công, 23/02/27 đến 18/05/27
+Thứ 3, tiết 3 → 3, GV B.V.Công, 02/03/27 đến 20/04/27
 
-INT1303	An toàn và bảo mật hệ thống thông tin	03	01	3	D24CQCN01-B	8	8	SECLAB.PTIT.EDU.VN, 502-A2	CS HN, Hà Đông	
-Thứ 2, tiết 13 → 16, GV V.M.Mạnh, 26/04/27 (TH)
-Thứ 3, tiết 7 → 7, GV V.M.Mạnh, 12/01/27 đến 26/01/27
-Thứ 3, tiết 8 → 9, GV V.M.Mạnh, 12/01/27 đến 26/01/27
-Thứ 3, tiết 7 → 7, GV V.M.Mạnh, 23/02/27 đến 04/05/27
-Thứ 3, tiết 8 → 9, GV V.M.Mạnh, 23/02/27 đến 04/05/27
+INT1303	An toàn và bảo mật hệ thống thông tin	03	01	3	D24CQCN08-B	73	72	SECLAB.PTIT.EDU.VN, 502-A2	CS HN, Hà Đông	
+Thứ 2, tiết 13 → 16, GV N.T.L.Phương, 26/04/27 (TH)
+Thứ 3, tiết 7 → 7, GV N.T.L.Phương, 12/01/27 đến 26/01/27
+Thứ 3, tiết 8 → 9, GV N.T.L.Phương, 12/01/27 đến 26/01/27
+Thứ 3, tiết 7 → 7, GV N.T.L.Phương, 23/02/27 đến 04/05/27
+Thứ 3, tiết 8 → 9, GV N.T.L.Phương, 23/02/27 đến 04/05/27
 
-INT1303	An toàn và bảo mật hệ thống thông tin	04	01	3	D24CQCN01-B	8	8	502-A2, SECLAB.PTIT.EDU.VN	Hà Đông, CS HN	
-Thứ 3, tiết 10 → 11, GV V.M.Mạnh, 12/01/27 đến 26/01/27
-Thứ 3, tiết 12 → 12, GV V.M.Mạnh, 12/01/27 đến 26/01/27
-Thứ 3, tiết 10 → 11, GV V.M.Mạnh, 23/02/27 đến 04/05/27
-Thứ 3, tiết 12 → 12, GV V.M.Mạnh, 23/02/27 đến 04/05/27
-Thứ 4, tiết 13 → 16, GV V.M.Mạnh, 14/04/27 (TH)
+INT1303	An toàn và bảo mật hệ thống thông tin	04	01	3	D24CQCN08-B	73	72	502-A2, SECLAB.PTIT.EDU.VN	Hà Đông, CS HN	
+Thứ 3, tiết 10 → 11, GV N.T.L.Phương, 12/01/27 đến 26/01/27
+Thứ 3, tiết 12 → 12, GV N.T.L.Phương, 12/01/27 đến 26/01/27
+Thứ 3, tiết 10 → 11, GV N.T.L.Phương, 23/02/27 đến 04/05/27
+Thứ 3, tiết 12 → 12, GV N.T.L.Phương, 23/02/27 đến 04/05/27
+Thứ 4, tiết 13 → 16, GV N.T.L.Phương, 14/04/27 (TH)
 
-INT1303	An toàn và bảo mật hệ thống thông tin	05	01	3	D24CQCN01-B	8	8	SECLAB.PTIT.EDU.VN, 502-A2	CS HN, Hà Đông	
+INT1303	An toàn và bảo mật hệ thống thông tin	05	01	3	D24CQCN08-B	73	73	SECLAB.PTIT.EDU.VN, 502-A2	CS HN, Hà Đông	
 Thứ 4, tiết 13 → 16, GV Đ.T.Duy, 21/04/27 (TH)
 Thứ 7, tiết 1 → 2, GV Đ.T.Duy, 16/01/27 đến 30/01/27
 Thứ 7, tiết 3 → 3, GV Đ.T.Duy, 16/01/27 đến 30/01/27
@@ -34,27 +34,27 @@ Thứ 7, tiết 1 → 2, GV Đ.T.Duy, 27/02/27 đến 22/05/27
 Thứ 7, tiết 3 → 3, GV Đ.T.Duy, 27/02/27
 Thứ 7, tiết 3 → 3, GV Đ.T.Duy, 01/05/27 đến 22/05/27
 
-INT1303	An toàn và bảo mật hệ thống thông tin	06	01	3	D24CQCN01-B	8	8	SECLAB.PTIT.EDU.VN, 502-A2	CS HN, Hà Đông	
+INT1303	An toàn và bảo mật hệ thống thông tin	06	01	3	D24CQCN08-B	73	65	SECLAB.PTIT.EDU.VN, 502-A2	CS HN, Hà Đông	
 Thứ 4, tiết 13 → 16, GV Đ.T.Duy, 28/04/27 (TH)
 Thứ 7, tiết 4 → 5, GV Đ.T.Duy, 16/01/27 đến 30/01/27
 Thứ 7, tiết 4 → 5, GV Đ.T.Duy, 27/02/27 đến 22/05/27
 Thứ 7, tiết 3 → 3, GV Đ.T.Duy, 06/03/27 đến 24/04/27
 
-INT1303	An toàn và bảo mật hệ thống thông tin	07	01	3	D24CQCN03-B	8	8	SECLAB.PTIT.EDU.VN, 502-A2	CS HN, Hà Đông	
+INT1303	An toàn và bảo mật hệ thống thông tin	07	01	3	D24CQCN08-B	73	73	SECLAB.PTIT.EDU.VN, 502-A2	CS HN, Hà Đông	
 Thứ 5, tiết 13 → 16, GV Đ.T.Duy, 22/04/27 (TH)
 Thứ 7, tiết 7 → 7, GV Đ.T.Duy, 16/01/27 đến 30/01/27
 Thứ 7, tiết 8 → 9, GV Đ.T.Duy, 16/01/27 đến 30/01/27
 Thứ 7, tiết 7 → 7, GV Đ.T.Duy, 27/02/27 đến 08/05/27
 Thứ 7, tiết 8 → 9, GV Đ.T.Duy, 27/02/27 đến 08/05/27
 
-INT1303	An toàn và bảo mật hệ thống thông tin	08	01	3	D24CQCN03-B	8	8	SECLAB.PTIT.EDU.VN, 502-A2	CS HN, Hà Đông	
+INT1303	An toàn và bảo mật hệ thống thông tin	08	01	3	D24CQCN08-B	73	72	SECLAB.PTIT.EDU.VN, 502-A2	CS HN, Hà Đông	
 Thứ 5, tiết 13 → 16, GV Đ.T.Duy, 29/04/27 (TH)
 Thứ 7, tiết 10 → 11, GV Đ.T.Duy, 16/01/27 đến 30/01/27
 Thứ 7, tiết 12 → 12, GV Đ.T.Duy, 16/01/27 đến 30/01/27
 Thứ 7, tiết 10 → 11, GV Đ.T.Duy, 27/02/27 đến 08/05/27
 Thứ 7, tiết 12 → 12, GV Đ.T.Duy, 27/02/27 đến 08/05/27
 
-INT1340	Nhập môn công nghệ phần mềm	05	-	3	D24CQCN11-B	8	8	503-A2, TRANS	Hà Đông	
+INT1340	Nhập môn công nghệ phần mềm	05	-	3	D24CQCN07-B	73	69	503-A2, TRANS	Hà Đông	
 Thứ 3, tiết 1 → 2, GV N.Đ.Hiến, 12/01/27 đến 26/01/27
 Thứ 3, tiết 3 → 3, GV N.Đ.Hiến, 12/01/27 đến 26/01/27
 Thứ 3, tiết 1 → 2, GV N.Đ.Hiến, 23/02/27 đến 18/05/27
@@ -62,25 +62,25 @@ Thứ 3, tiết 3 → 3, GV N.Đ.Hiến, 23/02/27
 Thứ 3, tiết 13 → 14, GV N.Đ.Hiến, 16/03/27 đến 23/03/27
 Thứ 3, tiết 3 → 3, GV N.Đ.Hiến, 27/04/27 đến 18/05/27
 
-INT1340	Nhập môn công nghệ phần mềm	06	-	3	D24CQCN11-B	8	8	503-A2, TRANS	Hà Đông	
+INT1340	Nhập môn công nghệ phần mềm	06	-	3	D24CQCN07-B	73	67	503-A2, TRANS	Hà Đông	
 Thứ 3, tiết 4 → 5, GV N.Đ.Hiến, 12/01/27 đến 26/01/27
 Thứ 3, tiết 4 → 5, GV N.Đ.Hiến, 23/02/27 đến 18/05/27
 Thứ 3, tiết 3 → 3, GV N.Đ.Hiến, 02/03/27 đến 20/04/27
 Thứ 3, tiết 13 → 14, GV N.Đ.Hiến, 30/03/27 đến 06/04/27
 
-INT1340	Nhập môn công nghệ phần mềm	07	-	3	D24CQCN11-B	8	8	602-A2	Hà Đông	
+INT1340	Nhập môn công nghệ phần mềm	07	-	3	D24CQCN07-B	73	65	602-A2	Hà Đông	
 Thứ 6, tiết 7 → 7, GV L.H.Dũng, 15/01/27 đến 29/01/27
 Thứ 6, tiết 8 → 9, GV L.H.Dũng, 15/01/27 đến 29/01/27
 Thứ 6, tiết 7 → 7, GV L.H.Dũng, 26/02/27 đến 07/05/27
 Thứ 6, tiết 8 → 9, GV L.H.Dũng, 26/02/27 đến 14/05/27
 
-INT1340	Nhập môn công nghệ phần mềm	08	-	3	D24CQCN11-B	8	8	602-A2	Hà Đông	
+INT1340	Nhập môn công nghệ phần mềm	08	-	3	D24CQCN07-B	73	71	602-A2	Hà Đông	
 Thứ 6, tiết 10 → 11, GV L.H.Dũng, 15/01/27 đến 29/01/27
 Thứ 6, tiết 12 → 12, GV L.H.Dũng, 15/01/27 đến 29/01/27
 Thứ 6, tiết 10 → 11, GV L.H.Dũng, 26/02/27 đến 14/05/27
 Thứ 6, tiết 12 → 12, GV L.H.Dũng, 26/02/27 đến 07/05/27
 
-INT1340	Nhập môn công nghệ phần mềm	09	-	3	D24CQCN11-B	8	8	501-A2, TRANS	Hà Đông	
+INT1340	Nhập môn công nghệ phần mềm	09	-	3	D24CQCN07-B	73	73	501-A2, TRANS	Hà Đông	
 Thứ 7, tiết 1 → 2, GV M.N.Lương, 16/01/27 đến 30/01/27
 Thứ 7, tiết 3 → 3, GV M.N.Lương, 16/01/27 đến 30/01/27
 Thứ 7, tiết 1 → 2, GV M.N.Lương, 27/02/27 đến 22/05/27
@@ -88,25 +88,25 @@ Thứ 7, tiết 3 → 3, GV M.N.Lương, 27/02/27
 Thứ 7, tiết 13 → 14, GV M.N.Lương, 20/03/27 đến 27/03/27
 Thứ 7, tiết 3 → 3, GV M.N.Lương, 01/05/27 đến 22/05/27
 
-INT1340	Nhập môn công nghệ phần mềm	10	-	3	D24CQCN11-B	8	8	501-A2, TRANS	Hà Đông	
+INT1340	Nhập môn công nghệ phần mềm	10	-	3	D24CQCN07-B	73	73	501-A2, TRANS	Hà Đông	
 Thứ 7, tiết 4 → 5, GV M.N.Lương, 16/01/27 đến 30/01/27
 Thứ 7, tiết 4 → 5, GV M.N.Lương, 27/02/27 đến 22/05/27
 Thứ 7, tiết 3 → 3, GV M.N.Lương, 06/03/27 đến 24/04/27
 Thứ 7, tiết 13 → 14, GV M.N.Lương, 03/04/27 đến 10/04/27
 
-INT1340	Nhập môn công nghệ phần mềm	11	-	3	D24CQCN11-B	8	8	501-A2	Hà Đông	
+INT1340	Nhập môn công nghệ phần mềm	11	-	3	D24CQCN07-B	73	73	501-A2	Hà Đông	
 Thứ 7, tiết 7 → 7, GV M.N.Lương, 16/01/27 đến 30/01/27
 Thứ 7, tiết 8 → 9, GV M.N.Lương, 16/01/27 đến 30/01/27
 Thứ 7, tiết 7 → 7, GV M.N.Lương, 27/02/27 đến 08/05/27
 Thứ 7, tiết 8 → 9, GV M.N.Lương, 27/02/27 đến 15/05/27
 
-INT1340	Nhập môn công nghệ phần mềm	12	-	3	D24CQCN11-B	8	8	503-A2	Hà Đông	
+INT1340	Nhập môn công nghệ phần mềm	12	-	3	D24CQCN07-B	73	73	503-A2	Hà Đông	
 Thứ 3, tiết 7 → 7, GV L.T.Anh, 12/01/27 đến 26/01/27
 Thứ 3, tiết 8 → 9, GV L.T.Anh, 12/01/27 đến 26/01/27
 Thứ 3, tiết 7 → 7, GV L.T.Anh, 23/02/27 đến 04/05/27
 Thứ 3, tiết 8 → 9, GV L.T.Anh, 23/02/27 đến 11/05/27
 
-INT1341	Nhập môn trí tuệ nhân tạo	06	-	3	D24CQCN07-B	9	9	702-A2, TRANS	Hà Đông	
+INT1341	Nhập môn trí tuệ nhân tạo	06	-	3	D24CQCN03-B	73	73	702-A2, TRANS	Hà Đông	
 Thứ 5, tiết 1 → 2, GV Đ.T.T.Quỳnh, 14/01/27 đến 28/01/27
 Thứ 5, tiết 3 → 3, GV Đ.T.T.Quỳnh, 14/01/27 đến 28/01/27
 Thứ 5, tiết 1 → 2, GV Đ.T.T.Quỳnh, 25/02/27 đến 20/05/27
@@ -114,25 +114,25 @@ Thứ 5, tiết 3 → 3, GV Đ.T.T.Quỳnh, 25/02/27
 Thứ 5, tiết 13 → 14, GV Đ.T.T.Quỳnh, 18/03/27 đến 25/03/27
 Thứ 5, tiết 3 → 3, GV Đ.T.T.Quỳnh, 29/04/27 đến 20/05/27
 
-INT1341	Nhập môn trí tuệ nhân tạo	07	-	3	D24CQCN07-B	9	9	702-A2, TRANS	Hà Đông	
+INT1341	Nhập môn trí tuệ nhân tạo	07	-	3	D24CQCN03-B	73	66	702-A2, TRANS	Hà Đông	
 Thứ 5, tiết 4 → 5, GV Đ.T.T.Quỳnh, 14/01/27 đến 28/01/27
 Thứ 5, tiết 4 → 5, GV Đ.T.T.Quỳnh, 25/02/27 đến 20/05/27
 Thứ 5, tiết 3 → 3, GV Đ.T.T.Quỳnh, 04/03/27 đến 22/04/27
 Thứ 5, tiết 13 → 14, GV Đ.T.T.Quỳnh, 01/04/27 đến 08/04/27
 
-INT1341	Nhập môn trí tuệ nhân tạo	08	-	3	D24CQCN07-B	9	9	702-A2	Hà Đông	
+INT1341	Nhập môn trí tuệ nhân tạo	08	-	3	D24CQCN03-B	73	73	702-A2	Hà Đông	
 Thứ 5, tiết 7 → 7, GV V.H.Thư, 14/01/27 đến 28/01/27
 Thứ 5, tiết 8 → 9, GV V.H.Thư, 14/01/27 đến 28/01/27
 Thứ 5, tiết 7 → 7, GV V.H.Thư, 25/02/27 đến 06/05/27
 Thứ 5, tiết 8 → 9, GV V.H.Thư, 25/02/27 đến 13/05/27
 
-INT1341	Nhập môn trí tuệ nhân tạo	09	-	3	D24CQCN07-B	9	9	702-A2	Hà Đông	
+INT1341	Nhập môn trí tuệ nhân tạo	09	-	3	D24CQCN03-B	73	73	702-A2	Hà Đông	
 Thứ 5, tiết 10 → 11, GV Đ.T.T.Quỳnh, 14/01/27 đến 28/01/27
 Thứ 5, tiết 12 → 12, GV Đ.T.T.Quỳnh, 14/01/27 đến 28/01/27
 Thứ 5, tiết 10 → 11, GV Đ.T.T.Quỳnh, 25/02/27 đến 13/05/27
 Thứ 5, tiết 12 → 12, GV Đ.T.T.Quỳnh, 25/02/27 đến 06/05/27
 
-INT1341	Nhập môn trí tuệ nhân tạo	10	-	3	D24CQCN07-B	9	9	602-A2, TRANS	Hà Đông	
+INT1341	Nhập môn trí tuệ nhân tạo	10	-	3	D24CQCN03-B	73	72	602-A2, TRANS	Hà Đông	
 Thứ 4, tiết 1 → 2, GV V.H.Thư, 13/01/27 đến 27/01/27
 Thứ 4, tiết 3 → 3, GV V.H.Thư, 13/01/27 đến 27/01/27
 Thứ 4, tiết 1 → 2, GV V.H.Thư, 24/02/27 đến 19/05/27
@@ -140,25 +140,25 @@ Thứ 4, tiết 3 → 3, GV V.H.Thư, 24/02/27
 Thứ 4, tiết 13 → 14, GV V.H.Thư, 17/03/27 đến 24/03/27
 Thứ 4, tiết 3 → 3, GV V.H.Thư, 28/04/27 đến 19/05/27
 
-INT1341	Nhập môn trí tuệ nhân tạo	11	-	3	D24CQCN07-B	9	9	602-A2, TRANS	Hà Đông	
+INT1341	Nhập môn trí tuệ nhân tạo	11	-	3	D24CQCN03-B	73	71	602-A2, TRANS	Hà Đông	
 Thứ 4, tiết 4 → 5, GV N.X.Đức, 13/01/27 đến 27/01/27
 Thứ 4, tiết 4 → 5, GV N.X.Đức, 24/02/27 đến 19/05/27
 Thứ 4, tiết 3 → 3, GV N.X.Đức, 03/03/27 đến 21/04/27
 Thứ 4, tiết 13 → 14, GV N.X.Đức, 31/03/27 đến 07/04/27
 
-INT1341	Nhập môn trí tuệ nhân tạo	12	-	3	D24CQCN07-B	9	9	602-A2	Hà Đông	
+INT1341	Nhập môn trí tuệ nhân tạo	12	-	3	D24CQCN03-B	73	66	602-A2	Hà Đông	
 Thứ 4, tiết 7 → 7, GV V.T.Sinh, 13/01/27 đến 27/01/27
 Thứ 4, tiết 8 → 9, GV V.T.Sinh, 13/01/27 đến 27/01/27
 Thứ 4, tiết 7 → 7, GV V.T.Sinh, 24/02/27 đến 05/05/27
 Thứ 4, tiết 8 → 9, GV V.T.Sinh, 24/02/27 đến 12/05/27
 
-INT1341	Nhập môn trí tuệ nhân tạo	13	-	3	D24CQCN07-B	9	9	602-A2	Hà Đông	
+INT1341	Nhập môn trí tuệ nhân tạo	13	-	3	D24CQCN03-B	73	73	602-A2	Hà Đông	
 Thứ 4, tiết 10 → 11, 13/01/27 đến 27/01/27
 Thứ 4, tiết 12 → 12, 13/01/27 đến 27/01/27
 Thứ 4, tiết 10 → 11, 24/02/27 đến 12/05/27
 Thứ 4, tiết 12 → 12, 24/02/27 đến 05/05/27
 
-INT1434	Lập trình Web	01	01	3	D24CQCN11-B	5	5	603-A2, 511-A3	Hà Đông	
+INT1434	Lập trình Web	01	01	3	D24CQCN07-B	36	34	603-A2, 511-A3	Hà Đông	
 Thứ 6, tiết 1 → 2, GV N.Đ.Quân, 15/01/27 đến 29/01/27
 Thứ 6, tiết 3 → 3, GV N.Đ.Quân, 15/01/27 đến 29/01/27
 Thứ 6, tiết 1 → 2, GV N.Đ.Quân, 26/02/27 đến 21/05/27
@@ -168,7 +168,7 @@ Thứ 7, tiết 2 → 5, GV N.Đ.Quân, 13/03/27 (TH)
 Thứ 7, tiết 2 → 5, GV N.Đ.Quân, 27/03/27 (TH)
 Thứ 7, tiết 2 → 5, GV N.Đ.Quân, 10/04/27 (TH)
 
-INT1434	Lập trình Web	02	01	3	D24CQCN11-B	5	5	511-A3, 603-A2	Hà Đông	
+INT1434	Lập trình Web	02	01	3	D24CQCN07-B	36	35	511-A3, 603-A2	Hà Đông	
 Thứ 5, tiết 6 → 9, GV D.T.Đức, 18/03/27 (TH)
 Thứ 5, tiết 6 → 9, GV D.T.Đức, 01/04/27 (TH)
 Thứ 5, tiết 6 → 9, GV D.T.Đức, 15/04/27 (TH)
@@ -176,7 +176,7 @@ Thứ 6, tiết 4 → 5, GV D.T.Đức, 15/01/27 đến 29/01/27
 Thứ 6, tiết 4 → 5, GV D.T.Đức, 26/02/27 đến 14/05/27
 Thứ 6, tiết 3 → 3, GV D.T.Đức, 05/03/27 đến 23/04/27
 
-INT1434	Lập trình Web	03	01	3	D24CQCN11-B	5	5	511-A3, 603-A2	Hà Đông	
+INT1434	Lập trình Web	03	01	3	D24CQCN07-B	73	73	511-A3, 603-A2	Hà Đông	
 Thứ 5, tiết 2 → 5, GV Đ.Đ.Dương, 11/03/27 (TH)
 Thứ 5, tiết 2 → 5, GV Đ.Đ.Dương, 25/03/27 (TH)
 Thứ 5, tiết 2 → 5, GV Đ.Đ.Dương, 08/04/27 (TH)
@@ -185,7 +185,7 @@ Thứ 6, tiết 8 → 9, GV Đ.Đ.Dương, 15/01/27 đến 29/01/27
 Thứ 6, tiết 7 → 7, GV Đ.Đ.Dương, 26/02/27 đến 23/04/27
 Thứ 6, tiết 8 → 9, GV Đ.Đ.Dương, 26/02/27 đến 30/04/27
 
-INT1434	Lập trình Web	04	01	3	D24CQCN11-B	5	5	603-A2, 511-A3	Hà Đông	
+INT1434	Lập trình Web	04	01	3	D24CQCN07-B	36	36	603-A2, 511-A3	Hà Đông	
 Thứ 6, tiết 10 → 11, GV Đ.Đ.Dương, 15/01/27 đến 29/01/27
 Thứ 6, tiết 12 → 12, GV Đ.Đ.Dương, 15/01/27 đến 29/01/27
 Thứ 6, tiết 10 → 11, GV Đ.Đ.Dương, 26/02/27 đến 30/04/27
@@ -194,7 +194,7 @@ Thứ 7, tiết 7 → 10, GV Đ.Đ.Dương, 13/03/27 (TH)
 Thứ 7, tiết 7 → 10, GV Đ.Đ.Dương, 27/03/27 (TH)
 Thứ 7, tiết 7 → 10, GV Đ.Đ.Dương, 10/04/27 (TH)
 
-INT1434	Lập trình Web	05	01	3	D24CQCN11-B	5	5	702-A2, 511-A3	Hà Đông	
+INT1434	Lập trình Web	05	01	3	D24CQCN07-B	36	33	702-A2, 511-A3	Hà Đông	
 Thứ 2, tiết 1 → 2, GV D.T.Đức, 11/01/27 đến 25/01/27
 Thứ 2, tiết 3 → 3, GV D.T.Đức, 11/01/27 đến 25/01/27
 Thứ 2, tiết 1 → 2, GV D.T.Đức, 22/02/27 đến 17/05/27
@@ -204,7 +204,7 @@ Thứ 3, tiết 6 → 9, GV D.T.Đức, 30/03/27 (TH)
 Thứ 3, tiết 6 → 9, GV D.T.Đức, 13/04/27 (TH)
 Thứ 3, tiết 6 → 9, GV D.T.Đức, 27/04/27 (TH)
 
-INT1434	Lập trình Web	06	01	3	D24CQCN11-B	5	5	702-A2, 511-A3	Hà Đông	
+INT1434	Lập trình Web	06	01	3	D24CQCN07-B	36	32	702-A2, 511-A3	Hà Đông	
 Thứ 2, tiết 4 → 5, GV D.T.Đức, 11/01/27 đến 25/01/27
 Thứ 2, tiết 4 → 5, GV D.T.Đức, 22/02/27 đến 10/05/27
 Thứ 2, tiết 3 → 3, GV D.T.Đức, 01/03/27 đến 19/04/27
@@ -212,7 +212,7 @@ Thứ 3, tiết 6 → 9, GV D.T.Đức, 06/04/27 (TH)
 Thứ 3, tiết 6 → 9, GV D.T.Đức, 20/04/27 (TH)
 Thứ 3, tiết 6 → 9, GV D.T.Đức, 04/05/27 (TH)
 
-INT1434	Lập trình Web	07	01	3	D24CQCN11-B	5	5	702-A2, 511-A3	Hà Đông	
+INT1434	Lập trình Web	07	01	3	D24CQCN07-B	36	31	702-A2, 511-A3	Hà Đông	
 Thứ 2, tiết 7 → 7, GV N.Q.Uy, 11/01/27 đến 25/01/27
 Thứ 2, tiết 8 → 9, GV N.Q.Uy, 11/01/27 đến 25/01/27
 Thứ 2, tiết 7 → 7, GV N.Q.Uy, 22/02/27 đến 19/04/27
@@ -221,7 +221,7 @@ Thứ 4, tiết 2 → 5, GV N.Q.Uy, 10/03/27 (TH)
 Thứ 4, tiết 2 → 5, GV N.Q.Uy, 24/03/27 (TH)
 Thứ 4, tiết 2 → 5, GV N.Q.Uy, 07/04/27 (TH)
 
-INT1434	Lập trình Web	08	01	3	D24CQCN11-B	5	5	702-A2, 511-A3	Hà Đông	
+INT1434	Lập trình Web	08	01	3	D24CQCN07-B	36	35	702-A2, 511-A3	Hà Đông	
 Thứ 2, tiết 10 → 11, GV N.Q.Uy, 11/01/27 đến 25/01/27
 Thứ 2, tiết 12 → 12, GV N.Q.Uy, 11/01/27 đến 25/01/27
 Thứ 2, tiết 10 → 11, GV N.Q.Uy, 22/02/27 đến 26/04/27
@@ -230,7 +230,7 @@ Thứ 4, tiết 6 → 9, GV N.Q.Uy, 17/03/27 (TH)
 Thứ 4, tiết 6 → 9, GV N.Q.Uy, 31/03/27 (TH)
 Thứ 4, tiết 6 → 9, GV N.Q.Uy, 14/04/27 (TH)
 
-INT1434	Lập trình Web	01	02	3	D24CQCN11-B	5	5	603-A2, 511-A3	Hà Đông	
+INT1434	Lập trình Web	01	02	3	D24CQCN07-B	36	32	603-A2, 511-A3	Hà Đông	
 Thứ 6, tiết 1 → 2, GV N.Đ.Quân, 15/01/27 đến 29/01/27
 Thứ 6, tiết 3 → 3, GV N.Đ.Quân, 15/01/27 đến 29/01/27
 Thứ 6, tiết 1 → 2, GV N.Đ.Quân, 26/02/27 đến 21/05/27
@@ -240,7 +240,7 @@ Thứ 7, tiết 2 → 5, GV N.Đ.Quân, 20/03/27 (TH)
 Thứ 7, tiết 2 → 5, GV N.Đ.Quân, 03/04/27 (TH)
 Thứ 7, tiết 2 → 5, GV N.Đ.Quân, 24/04/27 (TH)
 
-INT1434	Lập trình Web	02	02	3	D24CQCN11-B	5	5	511-A3, 603-A2	Hà Đông	
+INT1434	Lập trình Web	02	02	3	D24CQCN07-B	36	36	511-A3, 603-A2	Hà Đông	
 Thứ 5, tiết 10 → 13, GV D.T.Đức, 18/03/27 (TH)
 Thứ 5, tiết 10 → 13, GV D.T.Đức, 01/04/27 (TH)
 Thứ 5, tiết 10 → 13, GV D.T.Đức, 15/04/27 (TH)
@@ -248,7 +248,7 @@ Thứ 6, tiết 4 → 5, GV D.T.Đức, 15/01/27 đến 29/01/27
 Thứ 6, tiết 4 → 5, GV D.T.Đức, 26/02/27 đến 14/05/27
 Thứ 6, tiết 3 → 3, GV D.T.Đức, 05/03/27 đến 23/04/27
 
-INT1434	Lập trình Web	03	02	3	D24CQCN11-B	5	5	511-A3, 603-A2	Hà Đông	
+INT1434	Lập trình Web	03	02	3	D24CQCN07-B	73	73	511-A3, 603-A2	Hà Đông	
 Thứ 5, tiết 2 → 5, GV Đ.Đ.Dương, 18/03/27 (TH)
 Thứ 5, tiết 2 → 5, GV Đ.Đ.Dương, 01/04/27 (TH)
 Thứ 5, tiết 2 → 5, GV Đ.Đ.Dương, 15/04/27 (TH)
@@ -257,7 +257,7 @@ Thứ 6, tiết 8 → 9, GV Đ.Đ.Dương, 15/01/27 đến 29/01/27
 Thứ 6, tiết 7 → 7, GV Đ.Đ.Dương, 26/02/27 đến 23/04/27
 Thứ 6, tiết 8 → 9, GV Đ.Đ.Dương, 26/02/27 đến 30/04/27
 
-INT1434	Lập trình Web	04	02	3	D24CQCN11-B	5	5	603-A2, 511-A3	Hà Đông	
+INT1434	Lập trình Web	04	02	3	D24CQCN07-B	36	36	603-A2, 511-A3	Hà Đông	
 Thứ 6, tiết 10 → 11, GV Đ.Đ.Dương, 15/01/27 đến 29/01/27
 Thứ 6, tiết 12 → 12, GV Đ.Đ.Dương, 15/01/27 đến 29/01/27
 Thứ 6, tiết 10 → 11, GV Đ.Đ.Dương, 26/02/27 đến 30/04/27
@@ -266,7 +266,7 @@ Thứ 7, tiết 7 → 10, GV Đ.Đ.Dương, 20/03/27 (TH)
 Thứ 7, tiết 7 → 10, GV Đ.Đ.Dương, 03/04/27 (TH)
 Thứ 7, tiết 7 → 10, GV Đ.Đ.Dương, 24/04/27 (TH)
 
-INT1434	Lập trình Web	05	02	3	D24CQCN11-B	5	5	702-A2, 511-A3	Hà Đông	
+INT1434	Lập trình Web	05	02	3	D24CQCN07-B	36	36	702-A2, 511-A3	Hà Đông	
 Thứ 2, tiết 1 → 2, GV D.T.Đức, 11/01/27 đến 25/01/27
 Thứ 2, tiết 3 → 3, GV D.T.Đức, 11/01/27 đến 25/01/27
 Thứ 2, tiết 1 → 2, GV D.T.Đức, 22/02/27 đến 17/05/27
@@ -276,7 +276,7 @@ Thứ 3, tiết 10 → 13, GV D.T.Đức, 30/03/27 (TH)
 Thứ 3, tiết 10 → 13, GV D.T.Đức, 13/04/27 (TH)
 Thứ 3, tiết 10 → 13, GV D.T.Đức, 27/04/27 (TH)
 
-INT1434	Lập trình Web	06	02	3	D24CQCN11-B	5	5	702-A2, 511-A3	Hà Đông	
+INT1434	Lập trình Web	06	02	3	D24CQCN07-B	36	32	702-A2, 511-A3	Hà Đông	
 Thứ 2, tiết 4 → 5, GV D.T.Đức, 11/01/27 đến 25/01/27
 Thứ 2, tiết 4 → 5, GV D.T.Đức, 22/02/27 đến 10/05/27
 Thứ 2, tiết 3 → 3, GV D.T.Đức, 01/03/27 đến 19/04/27
@@ -284,7 +284,7 @@ Thứ 3, tiết 10 → 13, GV D.T.Đức, 06/04/27 (TH)
 Thứ 3, tiết 10 → 13, GV D.T.Đức, 20/04/27 (TH)
 Thứ 3, tiết 10 → 13, GV D.T.Đức, 04/05/27 (TH)
 
-INT1434	Lập trình Web	07	02	3	D24CQCN11-B	5	5	702-A2, 511-A3	Hà Đông	
+INT1434	Lập trình Web	07	02	3	D24CQCN07-B	36	31	702-A2, 511-A3	Hà Đông	
 Thứ 2, tiết 7 → 7, GV N.Q.Uy, 11/01/27 đến 25/01/27
 Thứ 2, tiết 8 → 9, GV N.Q.Uy, 11/01/27 đến 25/01/27
 Thứ 2, tiết 7 → 7, GV N.Q.Uy, 22/02/27 đến 19/04/27
@@ -293,7 +293,7 @@ Thứ 4, tiết 2 → 5, GV N.Q.Uy, 17/03/27 (TH)
 Thứ 4, tiết 2 → 5, GV N.Q.Uy, 31/03/27 (TH)
 Thứ 4, tiết 2 → 5, GV N.Q.Uy, 14/04/27 (TH)
 
-INT1434	Lập trình Web	08	02	3	D24CQCN11-B	5	5	702-A2, 511-A3	Hà Đông	
+INT1434	Lập trình Web	08	02	3	D24CQCN07-B	36	34	702-A2, 511-A3	Hà Đông	
 Thứ 2, tiết 10 → 11, GV N.Q.Uy, 11/01/27 đến 25/01/27
 Thứ 2, tiết 12 → 12, GV N.Q.Uy, 11/01/27 đến 25/01/27
 Thứ 2, tiết 10 → 11, GV N.Q.Uy, 22/02/27 đến 26/04/27
@@ -302,14 +302,19 @@ Thứ 4, tiết 10 → 13, GV N.Q.Uy, 17/03/27 (TH)
 Thứ 4, tiết 10 → 13, GV N.Q.Uy, 31/03/27 (TH)
 Thứ 4, tiết 10 → 13, GV N.Q.Uy, 14/04/27 (TH)
 
+INT13146	Xử lý ảnh	V7	-	3	D24CQCN08-B	30	19	703-A2	Hà Đông	
+Thứ 2, tiết 10 → 11, GV N.T.Khánh, 11/01/27 đến 25/01/27
+Thứ 2, tiết 12 → 12, GV N.T.Khánh, 11/01/27 đến 25/01/27
+Thứ 2, tiết 10 → 11, GV N.T.Khánh, 22/02/27 đến 10/05/27
+Thứ 2, tiết 12 → 12, GV N.T.Khánh, 22/02/27 đến 03/05/27
 
-INT13187	Thực tập cơ sở	01	-	4	D24CQCN11-B	15	15	HT-A2	Hà Đông	
+INT13187	Thực tập cơ sở	01	-	4	D24CQCN10-B	744	724	HT-A2	Hà Đông	
 Chủ nhật, tiết 1 → 2, 17/01/27
 
-INT13187	Thực tập cơ sở	02	-	4	D24CQCN11-B	15	15	HT-A2	Hà Đông	
+INT13187	Thực tập cơ sở	02	-	4	D24CQCN06-B	744	739	HT-A2	Hà Đông	
 Chủ nhật, tiết 1 → 2, 17/01/27
 
-INT14148	Cơ sở dữ liệu phân tán	01	-	3	D24CQCN01-B	8	8	703-A2, TRANS	Hà Đông	
+INT14148	Cơ sở dữ liệu phân tán	01	-	3	D24CQCN08-B	82	82	703-A2, TRANS	Hà Đông	
 Thứ 5, tiết 1 → 2, GV N.Đ.Hóa, 14/01/27 đến 28/01/27
 Thứ 5, tiết 3 → 3, GV N.Đ.Hóa, 14/01/27 đến 28/01/27
 Thứ 5, tiết 1 → 2, GV N.Đ.Hóa, 25/02/27 đến 20/05/27
@@ -317,19 +322,19 @@ Thứ 5, tiết 3 → 3, GV N.Đ.Hóa, 25/02/27
 Thứ 5, tiết 13 → 14, GV N.Đ.Hóa, 18/03/27 đến 25/03/27
 Thứ 5, tiết 3 → 3, GV N.Đ.Hóa, 29/04/27 đến 20/05/27
 
-INT14148	Cơ sở dữ liệu phân tán	03	-	3	D24CQCN01-B	8	8	703-A2	Hà Đông	
+INT14148	Cơ sở dữ liệu phân tán	03	-	3	D24CQCN08-B	82	79	703-A2	Hà Đông	
 Thứ 5, tiết 7 → 7, GV N.T.T.Thủy, 14/01/27 đến 28/01/27
 Thứ 5, tiết 8 → 9, GV N.T.T.Thủy, 14/01/27 đến 28/01/27
 Thứ 5, tiết 7 → 7, GV N.T.T.Thủy, 25/02/27 đến 06/05/27
 Thứ 5, tiết 8 → 9, GV N.T.T.Thủy, 25/02/27 đến 13/05/27
 
-INT14148	Cơ sở dữ liệu phân tán	04	-	3	D24CQCN03-B	8	8	703-A2	Hà Đông	
+INT14148	Cơ sở dữ liệu phân tán	04	-	3	D24CQCN08-B	82	82	703-A2	Hà Đông	
 Thứ 5, tiết 10 → 11, GV N.T.T.Thủy, 14/01/27 đến 28/01/27
 Thứ 5, tiết 12 → 12, GV N.T.T.Thủy, 14/01/27 đến 28/01/27
 Thứ 5, tiết 10 → 11, GV N.T.T.Thủy, 25/02/27 đến 13/05/27
 Thứ 5, tiết 12 → 12, GV N.T.T.Thủy, 25/02/27 đến 06/05/27
 
-INT14148	Cơ sở dữ liệu phân tán	05	-	3	D24CQCN03-B	8	8	601-A2, TRANS	Hà Đông	
+INT14148	Cơ sở dữ liệu phân tán	05	-	3	D24CQCN08-B	82	79	601-A2, TRANS	Hà Đông	
 Thứ 4, tiết 1 → 2, GV N.Đ.Hóa, 13/01/27 đến 27/01/27
 Thứ 4, tiết 3 → 3, GV N.Đ.Hóa, 13/01/27 đến 27/01/27
 Thứ 4, tiết 1 → 2, GV N.Đ.Hóa, 24/02/27 đến 19/05/27
@@ -337,35 +342,47 @@ Thứ 4, tiết 3 → 3, GV N.Đ.Hóa, 24/02/27
 Thứ 4, tiết 13 → 14, GV N.Đ.Hóa, 17/03/27 đến 24/03/27
 Thứ 4, tiết 3 → 3, GV N.Đ.Hóa, 28/04/27 đến 19/05/27
 
-INT14148	Cơ sở dữ liệu phân tán	06	-	3	D24CQCN03-B	8	8	601-A2, TRANS	Hà Đông	
+INT14148	Cơ sở dữ liệu phân tán	06	-	3	D24CQCN08-B	82	73	601-A2, TRANS	Hà Đông	
 Thứ 4, tiết 4 → 5, GV N.Đ.Hóa, 13/01/27 đến 27/01/27
 Thứ 4, tiết 4 → 5, GV N.Đ.Hóa, 24/02/27 đến 19/05/27
 Thứ 4, tiết 3 → 3, GV N.Đ.Hóa, 03/03/27 đến 21/04/27
 Thứ 4, tiết 13 → 14, GV N.Đ.Hóa, 31/03/27 đến 07/04/27
 
-INT14148	Cơ sở dữ liệu phân tán	07	-	3	D24CQCN01-B	8	8	601-A2	Hà Đông	
+INT14148	Cơ sở dữ liệu phân tán	07	-	3	D24CQCN08-B	82	74	601-A2	Hà Đông	
 Thứ 4, tiết 7 → 7, GV P.T.Hà, 13/01/27 đến 27/01/27
 Thứ 4, tiết 8 → 9, GV P.T.Hà, 13/01/27 đến 27/01/27
 Thứ 4, tiết 7 → 7, GV P.T.Hà, 24/02/27 đến 05/05/27
 Thứ 4, tiết 8 → 9, GV P.T.Hà, 24/02/27 đến 12/05/27
 
-SKD1111	Kỹ năng đổi mới sáng tạo	10	-	1	D24CQCN11-B	8	8	701-A2	Hà Đông	
+INT14148	Cơ sở dữ liệu phân tán	08	-	3	D24CQCN08-B	82	81	601-A2	Hà Đông	
+Thứ 4, tiết 10 → 11, GV N.Đ.Hóa, 13/01/27 đến 27/01/27
+Thứ 4, tiết 12 → 12, GV N.Đ.Hóa, 13/01/27 đến 27/01/27
+Thứ 4, tiết 10 → 11, GV N.Đ.Hóa, 24/02/27 đến 12/05/27
+Thứ 4, tiết 12 → 12, GV N.Đ.Hóa, 24/02/27 đến 05/05/27
+
+INT14189	Quản lý dự án phần mềm	V6	-	3	D24CQCN10-B	30	20	503-A2	Hà Đông	
+Thứ 7, tiết 7 → 7, GV N.Đ.Quảng, 16/01/27 đến 30/01/27
+Thứ 7, tiết 8 → 9, GV N.Đ.Quảng, 16/01/27 đến 30/01/27
+Thứ 7, tiết 7 → 7, GV N.Đ.Quảng, 27/02/27 đến 08/05/27
+Thứ 7, tiết 8 → 9, GV N.Đ.Quảng, 27/02/27 đến 15/05/27
+
+SKD1111	Kỹ năng đổi mới sáng tạo	10	-	1	D24CQCN06-B	83	82	701-A2	Hà Đông	
 Thứ 2, tiết 1 → 2, GV B.V.Anh, 12/04/27 đến 10/05/27
 
-SKD1111	Kỹ năng đổi mới sáng tạo	11	-	1	D24CQCN11-B	8	8	701-A2	Hà Đông	
+SKD1111	Kỹ năng đổi mới sáng tạo	11	-	1	D24CQCN06-B	83	82	701-A2	Hà Đông	
 Thứ 2, tiết 3 → 4, GV B.V.Anh, 12/04/27 đến 10/05/27
 
-SKD1111	Kỹ năng đổi mới sáng tạo	12	-	1	D24CQCN11-B	8	8	701-A2	Hà Đông	
+SKD1111	Kỹ năng đổi mới sáng tạo	12	-	1	D24CQCN06-B	83	74	701-A2	Hà Đông	
 Thứ 2, tiết 8 → 9, GV T.A.Quân, 12/04/27 đến 10/05/27
 
-SKD1111	Kỹ năng đổi mới sáng tạo	13	-	1	D24CQCN11-B	8	8	701-A2	Hà Đông	
+SKD1111	Kỹ năng đổi mới sáng tạo	13	-	1	D24CQCN06-B	83	83	701-A2	Hà Đông	
 Thứ 2, tiết 10 → 11, GV T.A.Quân, 12/04/27 đến 10/05/27
 
-SKD1111	Kỹ năng đổi mới sáng tạo	14	-	1	D24CQCN11-B	8	8	601-A2	Hà Đông	
+SKD1111	Kỹ năng đổi mới sáng tạo	14	-	1	D24CQCN06-B	83	83	601-A2	Hà Đông	
 Thứ 6, tiết 3 → 4, GV T.A.Quân, 16/04/27 đến 14/05/27
 
-SKD1111	Kỹ năng đổi mới sáng tạo	15	-	1	D24CQCN11-B	8	8	601-A2	Hà Đông	
+SKD1111	Kỹ năng đổi mới sáng tạo	15	-	1	D24CQCN10-B	83	82	601-A2	Hà Đông	
 Thứ 6, tiết 8 → 9, GV T.A.Quân, 16/04/27 đến 14/05/27
 
-SKD1111	Kỹ năng đổi mới sáng tạo	16	-	1	D24CQCN11-B	8	8	601-A2	Hà Đông	
+SKD1111	Kỹ năng đổi mới sáng tạo	16	-	1	D24CQCN06-B	83	83	601-A2	Hà Đông	
 Thứ 6, tiết 10 → 11, GV N.T.K.Chi, 16/04/27 đến 14/05/27
